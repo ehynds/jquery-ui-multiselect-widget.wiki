@@ -1,2 +1,1 @@
-
-Here is a maintained fork of this project: https://github.com/gs-akhan/jquery-ui-multiselect-widget
+A more up to date fork of this project is located [here](https://github.com/gs-akhan/jquery-ui-multiselect-widget) but work is being done to bring the original back up to date.
