@@ -47,7 +47,7 @@ The name of the effect to use when the menu opens. To control the speed as well,
 ***
 `hide`
 
-	The name of the effect to use when the menu closes. To control the speed as well, pass in an array: `['explode', 500]`  
+The name of the effect to use when the menu closes. To control the speed as well, pass in an array: `['explode', 500]`  
 **Default:** Empty string
 ***
 `autoOpen`
