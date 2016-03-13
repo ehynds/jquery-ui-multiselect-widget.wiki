@@ -39,6 +39,10 @@ Returns a boolean denoting if the widget is currently open or not.
 
 Returns an array of all the checked boxes.
 ***
+`getUnchecked`
+
+Returns an array of all the boxes that are not checked.
+***
 `getButton`
 
 Returns the button element.
