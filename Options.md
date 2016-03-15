@@ -74,3 +74,10 @@ This option allows you to position the menu anywhere you'd like relative to the 
 
 Selector for the element under which the multiselect elements should be added.  
 **Default:** `"body"`
+
+***
+
+`menuWidth`
+
+Sets a width for the menu after the button is clicked. Useful if you have long text options or there was limited space for the select.  
+**Default:** Default matches the button width.
