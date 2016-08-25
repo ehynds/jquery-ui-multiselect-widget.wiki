@@ -30,3 +30,5 @@ Once the document is ready, initialize the widget on the select box:
 ### Filter Plugin
 
 A filtering widget is available which, once initialized on a multiselect instance, will insert a text box inside the widget header. Typing in the input will filter rows and return matches in real time. To view a demo, download, or read the documentation, head to the [demo page.](http://www.erichynds.com/examples/jquery-ui-multiselect-widget/demos/index.htm#filter)
+
+    $("select").multiselect().multiselectfilter();
