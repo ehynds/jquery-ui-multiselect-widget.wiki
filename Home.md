@@ -38,7 +38,7 @@ The height you'll need to set depends on the font size and padding you use, so i
 
 The checkboxes can be accessed after calling the "widget" method. Simply manually trigger the NATIVE click event on them:
 
-    // manually check (or uncheck) the third checkbox in the menu:
+    // manually check (or uncheck) each checkbox in the menu:
     $("select").multiselect("widget").find(":checkbox").each(function(){
        this.click();
     });
