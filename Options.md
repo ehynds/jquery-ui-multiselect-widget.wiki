@@ -87,4 +87,5 @@ Sets a width for the menu after the button is clicked. Useful if you have long t
 `selectedListSeparator`
 
 Sets the separator text used to separate selected items shown in the button text.
+
 **Default:** ", "
