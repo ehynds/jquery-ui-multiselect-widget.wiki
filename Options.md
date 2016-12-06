@@ -81,3 +81,10 @@ Selector for the element under which the multiselect elements should be added.
 
 Sets a width for the menu after the button is clicked. Useful if you have long text options or there was limited space for the select.  
 **Default:** Default matches the button width.
+
+***
+
+`selectedListSeparator`
+
+Sets the separator text used to separate selected items shown in the button text.
+**Default:** ", "
