@@ -30,6 +30,8 @@ Check all checkboxes.
 `uncheckAll`
 
 Uncheck all checkboxes.
+
+In single select mode, this will also clear the current selection.
 ***
 `isOpen`
 
