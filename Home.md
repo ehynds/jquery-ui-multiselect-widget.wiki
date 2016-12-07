@@ -4,6 +4,9 @@ A more up to date fork of this project is located [here](https://github.com/gs-a
 
 This section comes from the *How do I...?* section of [Eric Hynds' blog.](http://www.erichynds.com/blog/jquery-ui-multiselect-widget)
 
+###Is this on npm?
+Yup! https://www.npmjs.com/package/jquery-ui-multiselect-widget
+
 ###Set default options for all multiselect instances?
 
 The options object is located in `$.ech.multiselect.prototype.options`. To configure options that all new instances will inherit, it's easier to set them in this object instead of on an instance-by-instance basis.
