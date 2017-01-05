@@ -63,7 +63,9 @@ If set to false, the widget will use radio buttons instead of checkboxes, forcin
 `classes`
 
 Additional class(es) to apply to BOTH the button and menu for further customization. Separate multiple classes with a space. You'll need to scope your CSS to differentiate between the button/menu: css /* button */ .ui-multiselect.myClass {} /* menu */ .ui-multiselect-menu.myClass {}  
+
 **Default:** Empty string
+
 ***
 `position`
 
@@ -89,3 +91,19 @@ Sets a width for the menu after the button is clicked. Useful if you have long t
 Sets the separator text used to separate selected items shown in the button text.
 
 **Default:** ", "
+
+***
+
+`showCheckAll`
+
+Determines if the Check All button should be shown.
+
+**Default:** true
+
+***
+
+`showUncheckAll`
+
+Determines if the Uncheck All button should be shown.
+
+**Default:** true
