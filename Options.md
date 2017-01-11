@@ -107,3 +107,11 @@ Determines if the Check All button should be shown.
 Determines if the Uncheck All button should be shown.
 
 **Default:** true
+
+***
+
+`groupColumns`
+
+Determines if option groups will be displayed as columns instead of rows.
+
+**Default:** false
