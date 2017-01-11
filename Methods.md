@@ -60,3 +60,31 @@ Set or get one of the options after the widget has been initialized. If changing
 `destroy`
 
 Destroy the widget and return to the original select box.
+***
+`getMenu`
+
+Returns the menu element for the widget.
+***
+`getLabels`
+
+Returns the labels for the options within the widget, the inputs are children of these labels.
+***
+`addOption`
+
+Allows you to add an option to the widget and the source element without the need for a refresh.
+
+Parameters:
+
+`attributes`: Attributes object for the option element being added. Should at least contain a value.
+
+`text`: Text to display for the option
+
+`groupLabel`: If supplied, the option will be added under the option group with this textual label.
+***
+`removeOption`
+
+Removes an option from the menu and source element that has the given value.
+
+Parameters:
+
+`value`: The value attribute of the element to be removed.
