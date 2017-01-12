@@ -41,10 +41,8 @@ The height you'll need to set depends on the font size and padding you use, so i
 
 The checkboxes can be accessed after calling the `getLabels` method. Simply manually trigger the NATIVE click event on them. The inputs are nested under the label tags if you need something specific from the radio/checkbox input.
 
-    // manually check (or uncheck) each checkbox in the menu:
-    $("select").multiselect("getLabels").find("something").each(function(){
-       this.click();
-    });
+    // manually check (or uncheck) an item with a specific value:
+    $("select").multiselect("getLabels").find("input[value=xyz]").click()
 
 
 All necessary events and actions, like updating the button value, will automatically fire.
