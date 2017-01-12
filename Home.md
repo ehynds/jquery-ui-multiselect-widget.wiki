@@ -39,14 +39,13 @@ The height you'll need to set depends on the font size and padding you use, so i
 
 ### Manually check or uncheck a checkbox?
 
-The checkboxes can be accessed after calling the "widget" method. Simply manually trigger the NATIVE click event on them:
+The checkboxes can be accessed after calling the `getLabels` method. Simply manually trigger the NATIVE click event on them. The inputs are nested under the label tags if you need something specific from the radio/checkbox input.
 
     // manually check (or uncheck) each checkbox in the menu:
-    $("select").multiselect("widget").find(":checkbox").each(function(){
+    $("select").multiselect("getLabels").find("something").each(function(){
        this.click();
     });
 
-The native click event must be used (trigger('click') will not work) due to this bug in jQuery's core.
 
 All necessary events and actions, like updating the button value, will automatically fire.
 
