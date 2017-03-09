@@ -4,7 +4,7 @@ Demos can be found [here](http://www.erichynds.com/examples/jquery-ui-multiselec
 
 ### Requirements
 * jQuery 1.4.2+
-* jQuery UI 1.8 widget factory and effects (if you'd like to use them)
+* jQuery UI 1.11 widget factory and effects (if you'd like to use them)
 * A jQuery UI theme
 * This widget: jquery.multiselect.js
 * The CSS file: jquery.multiselect.css
