@@ -1,5 +1,3 @@
-You rock for putting this together!!! Thank you!!! A more up to date fork of this project is located [here](https://github.com/gs-akhan/jquery-ui-multiselect-widget) but work is being done to bring the original back up to date.
-
 # Common Questions
 
 This section comes from the *How do I...?* section of [Eric Hynds' blog.](http://www.erichynds.com/blog/jquery-ui-multiselect-widget)
