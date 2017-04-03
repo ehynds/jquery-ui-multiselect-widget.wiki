@@ -8,3 +8,7 @@ By overriding the `_setButtonValue` method of the widget you can allow HTML in a
     };
 
 The parameter `value` being passed in contains the text being updated.
+
+
+### Images in the Drop down
+You can have images in the menu next to the checkbox for each option by adding the attribute `data-image-src` to any options that you would like to contain an image. The image will appear to the right of the checkbox for that option.
