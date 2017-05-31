@@ -1,6 +1,5 @@
 # Usage
-Original documentation can be found [here](http://www.erichynds.com/blog/jquery-ui-multiselect-widget)  
-Demos can be found [here](http://www.erichynds.com/examples/jquery-ui-multiselect-widget/demos/)
+Original documentation can be found [here](http://www.erichynds.com/blog/jquery-ui-multiselect-widget)
 
 ### Requirements
 * jQuery 1.4.2+
