@@ -1,5 +1,4 @@
 # Usage
-Original documentation can be found [here](http://www.erichynds.com/blog/jquery-ui-multiselect-widget)
 
 ### Requirements
 * jQuery 1.4.2+
