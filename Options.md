@@ -12,7 +12,8 @@ Height of the checkbox container (scroll area) in pixels. If set to "auto", the 
 ***
 `minWidth`
 
-Minimum width of the entire widget in pixels. Setting to "auto" will disable.  
+Minimum width of the entire widget in pixels. Setting to "auto" will disable. Can be a number, numeric string, or a percentage value as a string (`"25%"`)
+
 **Default:** `225`
 ***
 `checkAllText`
