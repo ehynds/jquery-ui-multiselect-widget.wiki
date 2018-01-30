@@ -116,3 +116,11 @@ Determines if the Uncheck All button should be shown.
 Determines if option groups will be displayed as columns instead of rows.
 
 **Default:** false
+
+***
+
+`disableInputsOnToggle`
+
+Determines if all option inputs should be disabled when the widget is disabled.
+
+**Default:** true
