@@ -75,8 +75,11 @@ This option allows you to position the menu anywhere you'd like relative to the 
 ***
 `appendTo`
 
-Selector for the element under which the multiselect elements should be added.  
-**Default:** `"body"`
+Selector for the element under which the multiselect elements should be added. This option follows the jQuery UI [recommended](https://api.jqueryui.com/theming/stacking-elements/) stacking order. If a dialog or `.ui-front` is found in the widget's ancestors, the menu will append to that element. Otherwise it will append to the body. Setting this option will override that behavior.
+
+Note: If you are seeing a truncated menu, explicitly set this option to body.
+
+**Default:** `null`
 
 ***
 
