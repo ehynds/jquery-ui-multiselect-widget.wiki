@@ -19,7 +19,7 @@ Construct a standard multiple select box. The `multiple` attribute is required:
     <option value="5">Option 5</option>
     </select>
 
-**Note:** It is important to terminate each option with an explicit `</option>` tag to prevent trailing white space that can affect features like selection lists.
+**Note:** It is important to terminate each option with an explicit `</option>` tag to prevent trailing white space that can affect widget features like selection lists.
 
 Once the document is ready, initialize the widget on the select box:  
 
