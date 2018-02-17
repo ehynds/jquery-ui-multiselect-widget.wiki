@@ -1,4 +1,4 @@
-Implementing the Multiselect Widget in dialogs is a common usage scenario.  There are several considerations to keep in mind for best results.
+Implementing the Multiselect widget in dialogs is a common usage scenario.  There are several considerations to keep in mind for best results.
 
 1.  If you are integrating the dialog into jQuery UI dialogs, then you need to check for whether height of the dialog and the placement of the widget button in the dialog leads to truncation of the widget's menu.  This truncation is caused by the widget being appended to a container that has `overflow: hidden` set and has the same z-index as the widget's menu.  The widget is preferentially appended to containers with the `ui-front` class (and `overflow: hidden`) set such as the jQuery UI dialog.  While this certainly addresses the stacking order for multiple jQuery UI widgets shown on screen, it can also lead to menu truncation in the case of a short dialog.
 
