@@ -11,18 +11,18 @@ Key things to keep in mind:
 The purpose of this wiki is not to comprehensively describe each option in Version 3--instead, we are just pointing out where there are changes.  The other wikis that describe the options will be updated to reflect the new options and usage.
 
 1.  Eliminated options
- a. `multiple` - The widget now directly references whether the multiple option is set on the underlying native select.
- b. `minWidth` - This option has been replaced by the buttonWidth option, since essentially minWidth was setting the button width in the past.
- c. `checkAllText` - The linkInfo option is now used for configuring all link text and icons.
- d. `uncheckAllText` - The linkInfo option is now used for configuring all link text and icons.
- e. `closeIcon` - The linkInfo option is now used for configuring all link text and icons.
- f. `showCheckAll` - Specifying the display and order of header links is now done with the header option.
- g. `showUncheckAll` - Specifying the display and order of header links is now done with the header option.
+- `multiple` - The widget now directly references whether the multiple option is set on the underlying native select.
+- `minWidth` - This option has been replaced by the buttonWidth option, since essentially minWidth was setting the button width in the past.
+- `checkAllText` - The linkInfo option is now used for configuring all link text and icons.
+- `uncheckAllText` - The linkInfo option is now used for configuring all link text and icons.
+- `closeIcon` - The linkInfo option is now used for configuring all link text and icons.
+- `showCheckAll` - Specifying the display and order of header links is now done with the header option.
+- `showUncheckAll` - Specifying the display and order of header links is now done with the header option.
 
 2.  Renamed Options
- a. `height`- Renamed as `menuHeight`.
- b. `show` - Renamed as `openEffect`.
- c. `hide` - Renamed as `closeEffect`.
+- `height`- Renamed as `menuHeight`.
+- `show` - Renamed as `openEffect`.
+- c. `hide` - Renamed as `closeEffect`.
 
 3.  New Option Usage
  
