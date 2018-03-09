@@ -1,6 +1,6 @@
 Version 3 of the multiselect widget is intended to keep the best parts of the past versions while making improvements and adding useful features.
 
-Key things to keep in mind:
+### Key things to keep in mind:
 
 1.  The CSS files now land in their own sub-folder.  If you have been using prior versions of the widget, you will very likely need to change your file paths for the CSS files.
 
@@ -10,7 +10,7 @@ Key things to keep in mind:
 
 The purpose of this wiki is not to comprehensively describe each option in Version 3--instead, we are just pointing out where there are changes.  The other wikis that describe the options will be updated to reflect the new options and usage.
 
-1.  Eliminated options
+**1.  Eliminated options**
 - `multiple` - The widget now directly references whether the multiple option is set on the underlying native select.
 - `minWidth` - This option has been replaced by the buttonWidth option, since essentially minWidth was setting the button width in the past.
 - `checkAllText` - The linkInfo option is now used for configuring all link text and icons.
@@ -19,17 +19,17 @@ The purpose of this wiki is not to comprehensively describe each option in Versi
 - `showCheckAll` - Specifying the display and order of header links is now done with the header option.
 - `showUncheckAll` - Specifying the display and order of header links is now done with the header option.
 
-2.  Renamed Options
+**2.  Renamed Options**
 - `height`- Renamed as `menuHeight`.
 - `show` - Renamed as `openEffect`.
 - `hide` - Renamed as `closeEffect`.
 
-3.  New Option Usage
+**3.  New Option Usage**
 - `header` - In addition to a false or string value, an array of keywords (e.g., 'checkAll') can now be specified for the header option to specify what links to show in the header and in what order.
 - `buttonWidth`, `menuWidth`, & `menuHeight` - These can now take a variety of units (e.g. '2in') specified as part of the dimension.  Additionally, the width dimensions can be specified as minimum values w/ the '>=' syntax. Lastly, each can take 'auto' as their value, and 'size' can be specified for the height dimension to make the widget reference the size attribute of the underlying native select.
 - `position` - When using this option, you do not have to specify an entire object, as the position properties you do specify are merged internally with the default object via an $.extend().
 
-4. New Options
+**4. New Options**
 
 
  
