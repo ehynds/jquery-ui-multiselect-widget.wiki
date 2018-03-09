@@ -33,8 +33,7 @@ The purpose of this wiki is not to comprehensively describe each option in Versi
 - `resizableMenu` - This option makes the menu resizable if the resizable widget is loaded.
 - `zIndex` - This option allows you to override the widget's automatic determination of best z-index for the menu, if needed.
 - `linkInfo` - This option allows you to provide a configuration object to specify alternative text, icons, and titles for the links used in the header (and button).  Refer to the linkDefaults object in the code for proper object structure.  
-
-**Note:** As an $.extend() is used to merge anything specified via linkInfo with the defaults in the linkDefaults object, you do not need to specify all link details, just the ones you want to change from the defaults.  Additionally, you can override the link details for all instances of the widget--refer to the i18n code details for how to do this.
+> **Note:** As an $.extend() is used to merge anything specified via linkInfo with the defaults in the linkDefaults object, you do not need to specify all link details, just the ones you want to change from the defaults.  Additionally, you can override the link details for all instances of the widget--refer to the i18n code details for how to do this.
 - `maxSelected` - This option allows you specify that a maximum number of options can be selected. 
 - `htmlText` - This option allows you to specify types of text in the widget that should be treated as html.
 - `wrapText` - This option allows you to specify types of text in the widget that should be wrapped.
