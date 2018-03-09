@@ -42,6 +42,10 @@ The purpose of this wiki is not to comprehensively describe each option in Versi
 - `groupsSelectable` - This option allows you to control whether the option groups can selected at once by clicking on the option header.
 - `groupsCollapsable` - This option allows you to control whether the option groups can collapsed by clicking on the collapse button that is displayed for each option header.
 
+**4. New Filter Options**
+- `filterRule` - This option allows you to specify alternative filter rules from the default "contains" filter rule.
+- `searchGroups` - This option makes the filter also search option headings.
+
 
 
 
