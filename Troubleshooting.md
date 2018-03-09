@@ -8,4 +8,6 @@
 3. Bootstrap - A minimal configuration to get Bootstrap on the page with the widget. I don't recommend doing this but here it is in case you want to anyway.
 
 ### $.widget is not a function
-Have you included jQuery and jQuery UI in your project?
+1. Have you included jQuery and jQuery UI in your project?
+
+2. Are these script tags loaded before you try to execute the JavaScript that sets the widgets?
