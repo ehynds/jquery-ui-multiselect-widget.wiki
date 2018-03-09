@@ -22,7 +22,7 @@ The purpose of this wiki is not to comprehensively describe each option in Versi
 2.  Renamed Options
 - `height`- Renamed as `menuHeight`.
 - `show` - Renamed as `openEffect`.
-- c. `hide` - Renamed as `closeEffect`.
+- `hide` - Renamed as `closeEffect`.
 
 3.  New Option Usage
  
