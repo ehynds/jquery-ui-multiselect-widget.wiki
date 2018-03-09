@@ -25,6 +25,13 @@ The purpose of this wiki is not to comprehensively describe each option in Versi
 - `hide` - Renamed as `closeEffect`.
 
 3.  New Option Usage
+- `header` - In addition to a false or string value, an array of keywords (e.g., 'checkAll') can now be specified for the header option to specify what links to show in the header and in what order.
+- `buttonWidth`, `menuWidth`, & `menuHeight` - These can now take a variety of units (e.g. '2in') specified as part of the dimension.  Additionally, the width dimensions can be specified as minimum values w/ the '>=' syntax. Lastly, each can take 'auto' as their value, and 'size' can be specified for the height dimension to make the widget reference the size attribute of the underlying native select.
+- `position` - When using this option, you do not have to specify an entire object, as the position properties you do specify are merged internally with the default object via an $.extend().
+
+4. New Options
+
+
  
 
 
