@@ -30,6 +30,7 @@ The purpose of this wiki is not to comprehensively describe each option in Versi
 - `position` - When using this option, you do not have to specify an entire object, as the position properties you do specify are merged internally with the default object via an $.extend().
 
 **4. New Options**
+- `resizableMenu` - This makes the menu resizable if the resizable widget is loaded.
 
 
  
