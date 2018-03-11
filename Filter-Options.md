@@ -20,8 +20,7 @@ One of the following keywords to specify how the filter should match the entered
 
 `contains`, `beginsWith`, `endsWith`, `exactMatch`, `containsNumber`, `isNumeric`, or `isNonNumeric`
 
-`contains` is the default.
-
+**Default:** `contains`
 ***
 
 `label`
@@ -36,6 +35,13 @@ Adds a label to the search input.
 Sets the placeholder text within the search input.
 
 **Default:** `'Enter keywords'`
+***
+
+`searchGroups`
+
+A true value makes the filter also search option group headings for a match.  
+
+**Default:** `false`
 ***
 
 `width`
