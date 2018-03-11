@@ -23,8 +23,8 @@ Thus the following are possibilities:
 _Example with alternate link text:_
 
     var linkText = {
-                checkAll: {text: 'All'},
-                uncheckAll: {text: 'None'}
+                checkAll: {text: 'All', title: 'Check All foos'},
+                uncheckAll: {text: 'None', title: 'Un-check All foos'}
             };
     $( "#foo" ).multiselect({ linkInfo: linkText});
 
