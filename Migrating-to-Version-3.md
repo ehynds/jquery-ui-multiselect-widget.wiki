@@ -27,7 +27,7 @@ The purpose of this wiki is not to comprehensively describe each option in Versi
 **3.  New Option Usage**
 - `header` - In addition to `false` or string value, an array of keywords (e.g., 'checkAll') can now be specified for the header option to specify what links to show in the header and in what order.
 - `buttonWidth`, `menuWidth`, & `menuHeight` - These can now take a variety of units (e.g. '2in') specified as part of the dimension.  Additionally, the width dimensions can be specified as minimum values w/ the '>=' syntax. Lastly, each can take 'auto' as their value, and 'size' can be specified for the height dimension to make the widget reference the size attribute of the underlying native select.
-- `position` - When using this option, you do not have to specify an entire object, as the position properties you do specify are merged internally with the default object via an $.extend().
+- `position` - When using this option, you do not have to specify an entire object, as the position properties you do specify are merged internally with the "default object" via an $.extend().  The "default object" is `{'my': 'left top', 'at': 'left bottom', 'of': $button}`.
 
 **4. New Options**
 - `resizableMenu` - This option makes the menu resizable if the resizable widget is loaded.
@@ -35,8 +35,8 @@ The purpose of this wiki is not to comprehensively describe each option in Versi
 - `linkInfo` - This option allows you to provide a configuration object to specify alternative text, icons, and titles for the links used in the header (and button).  Refer to the linkDefaults object in the code for proper object structure.  
 > **Note:** As an $.extend() is used to merge anything specified via linkInfo with the defaults in the linkDefaults object, you do not need to specify all link details, just the ones you want to change from the defaults.  Additionally, you can override the link details for all instances of the widget--refer to the i18n code details for how to do this.
 - `maxSelected` - This option allows you specify that a maximum number of options can be selected. 
-- `htmlText` - This option allows you to specify types of text in the widget that should be treated as html.
-- `wrapText` - This option allows you to specify types of text in the widget that should be wrapped.
+- `htmlText` - This option allows you to specify in which parts of the widget ('button' &/or 'options') that the text be treated as html.
+- `wrapText` - This option allows you to specify in which parts of the widget ('button', 'header', &/or 'options') that the text should be wrapped.
 - `listbox` - This option allows you to specify that the widget should not create a button and should be embedded in the html (not a pop-up).
 - `addInputNames` - This option allows you to control whether the widget creates input names for each checkbox input.
 - `groupsSelectable` - This option allows you to control whether the option groups can selected at once by clicking on the option header.
