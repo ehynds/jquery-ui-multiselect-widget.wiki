@@ -16,7 +16,7 @@ You can have images in the menu next to the checkbox for each option by adding t
 ### Custom Link Icons, Link Text, or Link Title Text
 The linkInfo option is intended to enable a high degree of customization of the icons and text used for links in the header and button.
 
-Refer to the linkDefaults object in the widget code for the overall object structure.  However, keep in mind that you do not need to provide a complete object for the linkInfo option.  You only need to provide the object properties that should be replaced in the linkDefaults object.  Additionally, you can specify custom link info to be used by all widget instances by using `$.ech.multiselect.prototype.options.linkInfo =` _(your customizations)_
+Refer to the linkDefaults object in the widget code for the overall object structure.  However, keep in mind that you do not need to provide a complete object for the linkInfo option.  You only need to provide the object properties that should be replaced in the linkDefaults object.  Additionally, you can specify link customizations to be used by all widget instances by using `$.ech.multiselect.prototype.options.linkInfo =` _(your customizations)_
 
 Thus the following are possibilities:
 
