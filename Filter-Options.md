@@ -20,6 +20,8 @@ One of the following keywords to specify how the filter should match the entered
 
 `contains`, `beginsWith`, `endsWith`, `exactMatch`, `containsNumber`, `isNumeric`, or `isNonNumeric`
 
+`contains` is the default.
+
 ***
 
 `label`
