@@ -1,5 +1,3 @@
-# Usage
-
 ### Requirements
 * jQuery 1.4.2+
 * jQuery UI 1.11 widget factory and effects (if you'd like to use them)
