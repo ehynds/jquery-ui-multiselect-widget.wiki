@@ -8,7 +8,7 @@ Version 3 of the multiselect widget is intended to keep the best parts of the pa
 
 3.  Additionally, there have been a number of new options added.
 
-The purpose of this wiki is not to comprehensively describe each option in Version 3--instead, we are just pointing out where there are changes.  The other wikis that describe the options will be updated to reflect the new options and usage.
+The purpose of this wiki page is not to comprehensively describe each option in Version 3.  Instead, we are just pointing out where there are changes.  The other wikis that describe the options will be updated to reflect the new options and usage.
 
 **1.  Eliminated options**
 - `multiple` - The widget now directly references whether the multiple option is set on the underlying native select.
