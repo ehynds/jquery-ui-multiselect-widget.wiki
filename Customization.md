@@ -21,3 +21,9 @@ Refer to the linkDefaults object in the widget code for the overall object.  How
 Thus the following are possibilities:
 
 _(sample linkInfo objects to be placed here)_
+
+    var linkText = {
+                checkAll: {text: 'All'},
+                uncheckAll: {text: 'None'}
+            };
+    $( "#foo" ).multiselect({ linkInfo: linkText});
