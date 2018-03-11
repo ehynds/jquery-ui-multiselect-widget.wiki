@@ -112,11 +112,3 @@ Fires when all the options are all unchecked by either clicking the "uncheck all
 ***
 `resize`
 ***
-
-## Filter Events
-`filter`
-***
-`input`
-***
-`search`
-***
