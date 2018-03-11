@@ -20,7 +20,7 @@ Refer to the linkDefaults object in the widget code for the overall object.  How
 
 Thus the following are possibilities:
 
-_Example with alternate link text:_
+_Example with custom link text and titles:_
 
     var linkText = {
                 checkAll: {text: 'All', title: 'Check All foos'},
