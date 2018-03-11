@@ -20,10 +20,20 @@ Refer to the linkDefaults object in the widget code for the overall object.  How
 
 Thus the following are possibilities:
 
-_(sample linkInfo objects to be placed here)_
+_Example with alternate link text:_
 
     var linkText = {
                 checkAll: {text: 'All'},
                 uncheckAll: {text: 'None'}
             };
     $( "#foo" ).multiselect({ linkInfo: linkText});
+
+
+_Example with Font Awesome icons:   (Assuming you have Font Awesome loaded.)_
+
+    var faIcons = {
+                checkAll: {icon: '<i class="fa fa-check-square-o" aria-hidden="true"></i>'},
+                uncheckAll: {icon: '<i class="fa fa-square-o" aria-hidden="true"></i>'}
+            };
+    $( "#foo" ).multiselect({ linkInfo: faIcons});
+
