@@ -38,7 +38,7 @@ The purpose of this wiki page is not to comprehensively describe each option in 
 - `maxSelected` - This option allows you specify that a maximum number of options can be selected. 
 - `htmlText` - This option allows you to specify in which parts of the widget ('button' &/or 'options') that the text be treated as html.
 - `wrapText` - This option allows you to specify in which parts of the widget ('button', 'header', &/or 'options') that the text should be wrapped.
-- `listbox` - This option allows you to specify that the widget should not create a button and should be embedded in the html (not a pop-up).
+- `listbox` - This option allows you to specify that the widget should not create a button and should be inserted in the html immediately after the native select (not a pop-up).
 - `addInputNames` - This option allows you to control whether the widget creates input names for each checkbox input.
 - `groupsSelectable` - This option allows you to control whether the option groups can selected at once by clicking on the option header.
 - `groupsCollapsable` - This option allows you to control whether the option groups can collapsed by clicking on the collapse button that is displayed for each option header.
