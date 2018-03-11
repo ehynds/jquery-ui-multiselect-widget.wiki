@@ -91,13 +91,13 @@ Fires when a checkbox is checked or unchecked.
 ***
 `beforeUncheckAll`
 ***
-'flipAll`
+`flipAll`
 ***
 `beforeFlipAll`
 ***
 `beforeCollapseAll`
 ***
-'collapseAll`
+`collapseAll`
 ***
 `beforeExpandAll`
 ***
