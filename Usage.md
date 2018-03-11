@@ -7,7 +7,7 @@
 
 ### The Basics
 
-Construct a standard multiple select box. The `multiple` attribute is required:
+Construct a standard select element. Adding `multiple` will create a multiple select widget while omitting it will create a single select widget.
 
     <select id="example" name="example" multiple="multiple">
     <option value="1">Option 1</option>
