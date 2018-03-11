@@ -67,3 +67,45 @@ Fires when a checkbox is checked or unchecked.
 * `ui.value` The value of the checkbox.
 * `ui.text` The text of the checkbox.
 * `ui.checked` Whether or not the input was checked or unchecked.
+
+***
+`refresh`
+***
+`resync`
+***
+`beforeoptgrouptoggle`
+***
+`beforecollapsetoggle`
+***
+`collapsetoggle`
+***
+`maxselected`
+***
+`change`
+***
+`resize`
+***
+`beforeClose`
+***
+`beforeCheckAll`
+***
+`beforeUncheckAll`
+***
+'flipAll
+***
+`beforeFlipAll`
+***
+`beforeCollapseAll`
+***
+'collapseAll`
+***
+`beforeExpandAll`
+***
+`expandAll`
+
+### Filter Events
+`input`
+***
+`filter`
+***
+`search`
