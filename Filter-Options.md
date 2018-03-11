@@ -16,8 +16,9 @@ Determines how long to wait (in milliseconds) after the user finishes typing to 
 
 `filterRule`
 
-One of the following keywords to specify how the filter should match the entered term with options and option groups.
-`contains`, `beginsWith`, `endsWith`, `exactMatch`, `containsNumber`, `isNumeric`, `isNonNumeric`
+One of the following keywords to specify how the filter should match the entered term with options and option groups:
+
+`contains`, `beginsWith`, `endsWith`, `exactMatch`, `containsNumber`, `isNumeric`, or `isNonNumeric`
 
 ***
 
