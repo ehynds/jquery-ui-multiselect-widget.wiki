@@ -1,3 +1,7 @@
+# Version 3
+
+Version 3 is available for download! Please check it out as it offers a lot of great improvements and better performance. The wiki will need some updates, please bear with us as the documentation gets updated.
+
 # Common Questions
 
 
@@ -44,7 +48,7 @@ The checkboxes can be accessed after calling the `getLabels` method. Simply manu
 
 All necessary events and actions, like updating the button value, will automatically fire.
 
-Alternatively, you could give the original `option` tag the `selected` attribute, and then call MultiSelect's `refresh` method.
+Alternatively, you could give the original `option` tag the `selected` attribute, and then call MultiSelect's `resync` method.
 
 ### Show checked values on another part of my page?
 
