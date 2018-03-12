@@ -5,7 +5,7 @@ Interact with the multiselect instance after it has been initialized by calling 
 ***
 `addOption`
 
-Allows you to add an option to the widget and the source element without the need for a refresh.
+Allows you to add an option to the widget menu and the source element without the need for a refresh.
 
 > Parameters:
 >
@@ -115,7 +115,7 @@ Opens the menu.
 ***
 `option`
 
-Set or get one of the options (settings, not menu or select options) after the widget has been initialized. If changing an option, the new option setting will take affect immediately.
+Set or get one of the options _(settings, not menu or select options)_ after the widget has been initialized. If changing an option, the new option setting will take affect immediately.
 ***
 `position`
 
