@@ -51,9 +51,10 @@ Check all checkboxes.
 ***
 `uncheckAll`
 
-Uncheck all checkboxes.  If the optional `groupID` parameter is supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are unchecked.
-
-In single select mode, this will also clear the current selection.
+Uncheck all checkboxes. In single select mode, this will also clear the current selection.
+> Parameter:
+>
+> `groupID` (optional)   If supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are unchecked.
 ***
 `flipAll`
 
