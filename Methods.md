@@ -95,6 +95,18 @@ Returns an array of all the boxes that are not checked.
 
 Returns the button element.
 ***
+`getCollapsed`
+
+Returns an array of the collapsed option groups.
+***
+`value`
+
+Returns the value of the native select or sets it and re-synchronizes the widget.
+
+> Parameter:
+>
+> `newValue` (optional) The new value to set.
+***
 `widget`
 
 Returns the menu container (all checkboxes inside).
