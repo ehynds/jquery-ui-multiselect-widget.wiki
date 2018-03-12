@@ -22,7 +22,7 @@ The easiest way is to call val() on the select box:
 
 The same can be accomplished using the multiselect API:
 
-    var array_of_checked_values = $("select").multiselect("value");
+    var values = $("select").multiselect("value");
 
 ### Retrieve values on the server?
 
