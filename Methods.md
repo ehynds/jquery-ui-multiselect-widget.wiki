@@ -27,7 +27,7 @@ Updates the button text to reflect the number of current selections or the list 
 ***
 `resync`
 
-Resynchonizes the widget's checkboxes with the selected states of the underlying native select.  This is useful if you set the value of the native select, then need to reflect the change in the widget.
+Resynchonizes the widget's checkboxes with the selected states of the underlying native select options.  This is useful if you set the value of the native select, then need to reflect the change in the widget.
 > Parameter:
 >
 > `skipDisabled` If true, disabled options are not changed.
