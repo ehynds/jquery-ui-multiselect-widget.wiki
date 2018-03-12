@@ -4,7 +4,7 @@ You can call any of these methods using the following:
 
 `updateCache`
 
-Reloads the cache of values to search against. Make sure you call this after dynamically adding or removing any inputs to the multiselect.
+Reloads the cache of values to search against.
 ***
 `destroy`
 
