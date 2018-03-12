@@ -15,6 +15,10 @@ Closes the menu.
 
 Reloads the checkbox menu. If you're dynamically adding/removing option tags on the original select via AJAX or DOM manipulation methods, call refresh to reflect the changes in the widget.
 ***
+`resync`
+
+Resynchonizes the widget's checkboxes with the selected states of the underlying native select.  This is useful if you set the value of the native select, then need to reflect the change in the widget.
+***
 `disable`
 
 Disable the entire widget.
@@ -25,13 +29,30 @@ Enable the entire widget.
 ***
 `checkAll`
 
-Check all checkboxes.
+Check all checkboxes.  If the optional `groupID` parameter is supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are checked.
+
+**Note:**  If the maxSelected option is set, this method will be ignored by the widget code.
 ***
 `uncheckAll`
 
-Uncheck all checkboxes.
+Uncheck all checkboxes.  If the optional `groupID` parameter is supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are unchecked.
 
 In single select mode, this will also clear the current selection.
+***
+`flipAll`
+
+Invert (flip) all checkboxes.  If the optional `groupID` parameter is supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are flipped.
+
+**Note:**  If the maxSelected option is set, this method may be ignored by the widget code, depending on how many checkboxes would be checked after the method runs.
+***
+`collapseAll`
+
+Collapse all option groups.  If the optional `groupID` parameter is supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are collapsed.
+***
+`expandAll`
+
+Expand all option groups.  If the optional `groupID` parameter is supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are expanded.
+
 ***
 `isOpen`
 
