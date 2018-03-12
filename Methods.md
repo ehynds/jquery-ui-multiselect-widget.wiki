@@ -18,6 +18,13 @@ Reloads the checkbox menu. If you're dynamically adding/removing option tags on 
 >
 > `init` If true, the refresh event is not triggered.
 ***
+`update`
+
+Updates the button text to reflect the number of current selections or the list of current selections, if the selectedList option is set.
+> Parameter:
+>
+> `isDefault` If true, the button text is also set as the default for the button to prevent form resets from reverting the text to the prior default value.
+***
 `resync`
 
 Resynchonizes the widget's checkboxes with the selected states of the underlying native select.  This is useful if you set the value of the native select, then need to reflect the change in the widget.
