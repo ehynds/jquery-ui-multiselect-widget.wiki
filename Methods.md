@@ -130,7 +130,7 @@ Removes an option from the menu and source element that has the given value.
 
 > Parameters:
 >
-> `value`: The value attribute of the element to be removed.
+> `value` The value attribute of the element to be removed.
 ***
 `resync`
 
