@@ -35,10 +35,16 @@ Resynchonizes the widget's checkboxes with the selected states of the underlying
 `disable`
 
 Disable the entire widget.
+> Parameter:
+>
+> `groupID` (optional)   If supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are disabled.
 ***
 `enable`
 
 Enable the entire widget.
+> Parameter:
+>
+> `groupID` (optional)   If supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are enabled.
 ***
 `checkAll`
 
