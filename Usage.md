@@ -5,6 +5,10 @@
 * This widget: jquery.multiselect.js
 * The CSS file: jquery.multiselect.css
 
+### Optional
+* jQuery UI position()
+* jQuery UI resizable()
+
 ### The Basics
 
 Construct a standard select element. Adding `multiple` will create a multiple select widget while omitting it will create a single select widget.
