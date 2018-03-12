@@ -31,7 +31,8 @@ _Example linkInfo option usage with custom link text and titles:_
     $( "#foo" ).multiselect({ linkInfo: linkText});
 
 
-_Example linkInfo option usage with Font Awesome icons:   (Assuming you have Font Awesome loaded.)_
+_Example linkInfo option usage with Font Awesome icons:   
+(Assuming you have Font Awesome loaded.)_
 
     var faIcons = {
                 checkAll: {icon: '<i class="fa fa-check-square-o" aria-hidden="true"></i>'},
