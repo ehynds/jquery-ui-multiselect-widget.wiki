@@ -28,7 +28,7 @@ _Example linkInfo option usage with custom link text and titles:_
                 checkAll: {text: 'All', title: 'Check All foos'},
                 uncheckAll: {text: 'None', title: 'Un-check All foos'}
             };
-    $( "#foo" ).multiselect({ linkInfo: linkText});
+    $( "#foo" ).multiselect({linkInfo: linkText});
 
 
 _Example linkInfo option usage with Font Awesome icons:   
@@ -38,5 +38,5 @@ _Example linkInfo option usage with Font Awesome icons:
                 checkAll: {icon: '<i class="fa fa-check-square-o" aria-hidden="true"></i>'},
                 uncheckAll: {icon: '<i class="fa fa-square-o" aria-hidden="true"></i>'}
             };
-    $( "#foo" ).multiselect({ linkInfo: faIcons});
+    $( "#foo" ).multiselect({linkInfo: faIcons});
 
