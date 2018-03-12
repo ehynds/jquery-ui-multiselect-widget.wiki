@@ -4,9 +4,10 @@ Do you want to put HTML in your button label? You can! Just remember that this o
 If you simply set the htmlText option for the button, e.g. `htmlText: ['button']`, then the internal _setButtonValue() function will treat any text it is provided as being HTML rather than plain text.  
 
 A good example use case of why you may want to do this is illustrated by setting the following settings options:
-`selectedList: 5,`
-`selectedListSeparator: ',<br>',`
-`htmlText: ['button']`
+
+    selectedList: 5,
+    selectedListSeparator: ',<br>',
+    htmlText: ['button']
 
 The above options would list the first 5 selections on individual lines in the button.
 
