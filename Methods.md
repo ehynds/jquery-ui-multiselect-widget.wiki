@@ -45,7 +45,7 @@ Enable the entire widget.
 Check all checkboxes.
 > Parameter:
 >
-> 'groupID` (optional) If provided, only the options that are in the option group corresponding to `groupID` (group index or group label) are checked.
+> `groupID` (optional) If provided, only the options that are in the option group corresponding to `groupID` (group index or group label) are checked.
 >
 > **Note:**  If the maxSelected option is set, this method will be ignored by the widget code.
 ***
