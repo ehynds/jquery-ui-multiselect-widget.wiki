@@ -2,7 +2,7 @@ Interact with the multiselect instance after it has been initialized by calling 
 
     // example:
     $("#multiselect").multiselect("method_name");
-
+***
 `open`
 
 Opens the menu.
