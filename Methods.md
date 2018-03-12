@@ -44,7 +44,7 @@ Enable the entire widget.
 
 Check all checkboxes.  If the optional `groupID` parameter is supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are checked.
 
-**Note:**  If the maxSelected option is set, this method will be ignored by the widget code.
+> **Note:**  If the maxSelected option is set, this method will be ignored by the widget code.
 ***
 `uncheckAll`
 
@@ -56,7 +56,7 @@ In single select mode, this will also clear the current selection.
 
 Invert (flip) all checkboxes.  If the optional `groupID` parameter is supplied, only the options that are in the option group corresponding to `groupID` (group index or group label) are flipped.
 
-**Note:**  If the maxSelected option is set, this method may be ignored by the widget code, depending on how many checkboxes would be checked after the method runs.
+> **Note:**  If the maxSelected option is set, this method may be ignored by the widget code, depending on how many checkboxes would be checked after the method runs.
 ***
 `collapseAll`
 
