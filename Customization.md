@@ -7,7 +7,7 @@ If you simply set the htmlText option for the button, e.g. `htmlText: ['button']
 You can have images in the menu next to the checkbox for each option by adding the attribute `data-image-src` to any options that you would like to contain an image. The image will appear to the right of the checkbox for that option.
 
 ### Custom Link Icons, Link Text, or Link Title Text
-The linkInfo option is intended to allow for a high degree of customization of the icons and text used for links in the header and button.  In the past, individual settings options were used to override the default text for links.  However, that approach is a bit unwieldy as more types of links are added and the ability to customize more link properties is added.  Thus, the generic linkInfo customization object was devised to allow a flexible, scaleable customization approach.
+The linkInfo option is intended to allow for a high degree of customization of the icons and text used for links in the header and button.
 
 Refer to the linkDefaults object in the widget code for the overall object structure.  However, keep in mind that you do not need to provide a complete object for the linkInfo option.  You only need to provide the object properties that should be replaced in the linkDefaults object.  Additionally, you can specify link customizations to be used by all widget instances by using `$.ech.multiselect.prototype.options.linkInfo =` _(your customizations)_
 
