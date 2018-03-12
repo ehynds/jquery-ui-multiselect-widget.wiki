@@ -71,6 +71,18 @@ Expand all option groups.  If the optional `groupID` parameter is supplied, only
 
 Returns a boolean denoting if the widget is currently open or not.
 ***
+`buttonMessage`
+
+Displays a message in the widget button for 1 second.
+
+> Parameter:
+>
+> `message` The message to display.
+***
+`getNamespaceID`
+
+Returns the namespace ID of the current widget instance.
+***
 `getChecked`
 
 Returns an array of all the checked boxes.
