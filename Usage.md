@@ -1,5 +1,5 @@
 ### Requirements
-* jQuery 1.4.2+
+* jQuery 1.8+
 * jQuery UI 1.11 widget factory and effects (if you'd like to use them)
 * A jQuery UI theme
 * This widget: jquery.multiselect.js
