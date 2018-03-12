@@ -117,6 +117,10 @@ Opens the menu.
 
 Set or get one of the options after the widget has been initialized. If changing an option, the new option setting will take affect immediately.
 ***
+`position`
+
+Resets the positioning of the menu relative to the button. This may be needed if the div containing the button is scrolled, for example.
+***
 `refresh`
 
 Reloads the checkbox menu. If you're dynamically adding/removing option tags on the original select via AJAX or DOM manipulation methods, call refresh to reflect the changes in the widget.
