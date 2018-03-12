@@ -1,7 +1,7 @@
 You can call any of these methods using the following:
 
 `$("select").multiselectfilter("method_name");`
-
+***
 `updateCache`
 
 Reloads the cache of values to search against.
