@@ -8,6 +8,8 @@ Version 3 of the multiselect widget is intended to keep the best parts of the pa
 
 3.  Additionally, there have been a number of new options added.
 
+4.  To support the new features and functionality, a number of new widget methods have also been added.
+
 The purpose of this wiki page is not to comprehensively describe each option in Version 3.  Instead, we are just pointing out where there are changes.  The other wikis that describe the options will be updated to reflect the new options and usage.
 
 **1.  Eliminated options**
@@ -46,6 +48,16 @@ The purpose of this wiki page is not to comprehensively describe each option in 
 **5. New Filter Options**
 - `filterRule` - This option allows you to specify alternative filter rules from the default "contains" filter rule.
 - `searchGroups` - This option makes the filter also search option headings.
+
+**6. New Widget Methods**
+- `buttonMessage` - Displays a message in the button for one second.
+- `collapseAll` - Collapse all option groups or just the one specified by optional parameteter `groupID`.
+- `expandAll` - Expand all option groups or just the one specified by optional parameter `groupID`.
+- `flipAll` - Invert (flip) all options checked state or just the option group specified by optional parameter `groupID`.
+- `getCollapsed` - Returns an array of the currently collapsed option groups.
+- `getNamespaceID` - Returns the namespace ID of the current widget instance.
+- `resync` - Re-synchronizes the menu options checked state with the selected state of the native select's options.
+- `value` - Sets or returns the value of the underlying select element. If setting, the widget's menu options are re-synchonized with the underlying select.
 
 
 
