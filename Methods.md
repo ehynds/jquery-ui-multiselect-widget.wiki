@@ -17,7 +17,7 @@ Allows you to add an option to the widget and the source element without the nee
 ***
 `buttonMessage`
 
-Displays a message in the widget button for 1 second.
+Displays a message in the widget button for one second.
 
 > Parameter:
 >
