@@ -113,6 +113,10 @@ Returns a boolean denoting if the widget is currently open or not.
 
 Opens the menu.
 ***
+`option`
+
+Set or get one of the options (settings, not menu or select options) after the widget has been initialized. If changing an option, the new option setting will take affect immediately.
+***
 `position`
 
 Resets the positioning of the menu relative to the button. This may be needed if the div containing the button is scrolled, for example.
