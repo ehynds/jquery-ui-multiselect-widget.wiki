@@ -16,14 +16,14 @@ Closes the menu.
 Reloads the checkbox menu. If you're dynamically adding/removing option tags on the original select via AJAX or DOM manipulation methods, call refresh to reflect the changes in the widget.
 > Parameter:
 >
-> `init` If true, the refresh event is not triggered.
+> `init` (optional) If true, the refresh event is not triggered.  Default = `false`
 ***
 `update`
 
 Updates the button text to reflect the number of current selections or the list of current selections, if the selectedList option is set.
 > Parameter:
 >
-> `isDefault` If true, the button text is also set as the default for the button to prevent form resets from reverting the text to the prior default value.
+> `isDefault` (optional) If true, the button text is also set as the default for the button to prevent form resets from reverting the text to the prior default value.   Default = `false`
 ***
 `resync`
 
