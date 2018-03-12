@@ -34,7 +34,7 @@ Check all checkboxes.
 ***
 `close`
 
-Closes the menu.
+Closes the menu.  If a close effect was specified as a widget option, then it will be used.
 ***
 `collapseAll`
 
@@ -111,7 +111,7 @@ Returns a boolean denoting if the widget is currently open or not.
 ***
 `open`
 
-Opens the menu.
+Opens the menu.  If an open effect was specified as a widget option, then it will be used.
 ***
 `option`
 
