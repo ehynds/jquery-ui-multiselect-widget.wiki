@@ -1,7 +1,7 @@
 ### HTML In Button Label
 Do you want to put HTML in your button label? You can! Just remember that this opens you up to XSS vulnerabilities. 
 
-If you simply set the htmlText option, e.g. `htmlText: ['button']`, then the internal _setButtonValue() function will treat any text it is provided as being HTML rather than plain text.
+If you simply set the htmlText option for the button, e.g. `htmlText: ['button']`, then the internal _setButtonValue() function will treat any text it is provided as being HTML rather than plain text.
 
 ### Images in the Drop down
 You can have images in the menu next to the checkbox for each option by adding the attribute `data-image-src` to any options that you would like to contain an image. The image will appear to the right of the checkbox for that option.
