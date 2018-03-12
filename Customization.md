@@ -22,9 +22,7 @@ In general terms, both linkDefaults and the linkInfo option are nested objects o
 
 > **Note:** The linkDefaults object also specifies a class name for each of the above top level keys/links.  The class names are used internally in the widget and _should not be overridden_.
 
-Thus the following are possibilities:
-
-_Example with custom link text and titles:_
+_Example linkInfo option usage with custom link text and titles:_
 
     var linkText = {
                 checkAll: {text: 'All', title: 'Check All foos'},
@@ -33,7 +31,7 @@ _Example with custom link text and titles:_
     $( "#foo" ).multiselect({ linkInfo: linkText});
 
 
-_Example with Font Awesome icons:   (Assuming you have Font Awesome loaded.)_
+_Example linkInfo option usage with Font Awesome icons:   (Assuming you have Font Awesome loaded.)_
 
     var faIcons = {
                 checkAll: {icon: '<i class="fa fa-check-square-o" aria-hidden="true"></i>'},
