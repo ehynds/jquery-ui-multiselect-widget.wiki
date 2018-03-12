@@ -12,10 +12,12 @@ Hook into any of the events below by either binding to the event name, or passin
         }
     });
 
+You can cancel any of the events by returning false in the handler.
+
 ***
 `beforecheckall`
 
-Fires right before all menu options are checked. Cancel the event by returning false in the handler.
+Fires right before all menu options are checked.
 ***
 `beforeclose`
 
@@ -23,19 +25,21 @@ Fires right before the menu closes. Prevent the menu from closing by returning f
 ***
 `beforecollapseall`
 
-Fires right before all option groups are collapsed. Cancel the event by returning false in the handler.
+Fires right before all option groups are collapsed.
 ***
 `beforecollapsetoggle`
 
-Fires right before the collapsed state of a specific option group is toggled. Cancel the event by returning false in the handler.
+Fires right before the collapsed state of a specific option group is toggled.
+
 ***
 `beforeexpandall`
 
-Fires right before all option groups are expanded. Cancel the event by returning false in the handler.
+Fires right before all option groups are expanded.
+
 ***
 `beforeflipall`
 
-Fires right before all menu options are inverted (flipped). Cancel the event by returning false in the handler.
+Fires right before all menu options are inverted (flipped).
 ***
 `beforeopen`
 
@@ -43,10 +47,12 @@ Fires right before the menu opens. Prevent the menu from opening by returning fa
 ***
 `beforeoptgrouptoggle`
 
-Fires right before the check state of options in a specific option group is toggled. Cancel the event by returning false in the ***
+Fires right before the check state of options in a specific option group is toggled. 
+
+***
 `beforeuncheckall`
 
-Fires right before all menu options are unchecked. Cancel the event by returning false in the handler.
+Fires right before all menu options are unchecked.
 ***
 `checkall`
 
