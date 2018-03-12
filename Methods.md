@@ -1,7 +1,7 @@
 Interact with the multiselect instance after it has been initialized by calling any of the below methods _(listed in alphabetical order)_.
 
     // example:
-    $("#multiselect").multiselect("method_name", "parameter 1", "parameter 2", "...");
+    $("#foobar").multiselect("method_name", "parameter 1", "parameter 2", "...");
 ***
 `addOption`
 
