@@ -70,6 +70,10 @@ Valid link identifiers for the header are: `checkAll`, `uncheckAll`, `flipAll`, 
 
 **Default:** `['checkAll','uncheckAll']`
 ***
+`htmlText`
+
+
+***
 `linkInfo`
 
 A plain object that allows link customization information to be specified.  The structure of the object is similar to the linkDefaults object in the widget code.  Generally, it is a nested object:  
@@ -86,11 +90,13 @@ _The recognized link keys are the following: open, close, checkAll, uncheckAll, 
 **Note:** Because the supplied object is merged with the internal linkDefaults object via an $.extend(), you only need to specify the items in the settings option to be changed from the default.
 
 Refer to the [Customization](https://github.com/ehynds/jquery-ui-multiselect-widget/wiki/Customization) wiki for a detailed description of how to use this option.
+
 **Default:** `null`
 ***
 `maxSelected`
 
 An integer value may be specified. If the current count of selections is greater than maxSelected when a new selection is made, then a message is displayed, and the new selection is undone.
+
 **Default:** `null`
 `menuHeight`
 
