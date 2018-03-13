@@ -33,6 +33,7 @@ Additional class(es) to apply to BOTH the button and menu for further customizat
 
     /* button styling with custom class name*/
     .ui-multiselect.myClass {}
+     
     /* menu styling with custom class name */
     .ui-multiselect-menu.myClass {}
 
