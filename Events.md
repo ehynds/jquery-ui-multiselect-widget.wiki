@@ -1,7 +1,7 @@
 Hook into any of the events below by either binding to the event name, or passing in the name of the event during initialization:
 
     // bind to event
-    $("#multiselect").bind("multiselectopen", function(event, ui){
+    $("#multiselect").on("multiselectopen", function(event, ui){
         // event handler here
     });
 
@@ -163,4 +163,11 @@ Fires when all the options are all unchecked by either clicking the "uncheck all
 `resize`
 
 Triggered when the widget is resized, if the resizableMenu option is enabled.  Returning false from the event handler cancels the resize operation.
+
+>     $("#multiselect").bind("multiselectoptgrouptoggle", function(event, ui){
+>         //Function body
+>     });
+>
+> * `event` The original event object, most likely click.
+> * `ui` An object containing the dimensions of the menu.  Refer to the jQuery UI resizable widget documentation for more details.
 ***
