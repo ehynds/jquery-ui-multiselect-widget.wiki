@@ -59,7 +59,7 @@ _Example linkInfo option usage with Font Awesome icons:
 
 _Example linkInfo option usage with HTML entities used as icons:_
 
-    var faIcons = {
+    var htmlIcons = {
         open: {icon: '<span class="html-entity"></span>'},
         checkAll: {icon: '<span class="html-entity"></span>'},
         uncheckAll: {icon: '<span class="html-entity"></span>'},
@@ -70,4 +70,4 @@ _Example linkInfo option usage with HTML entities used as icons:_
         expand: {icon: '<span class="html-entity"></span>'},
     };
 
-    $( "#foo" ).multiselect({linkInfo: faIcons});
+    $( "#foo" ).multiselect({linkInfo: htmlIcons});
