@@ -104,7 +104,7 @@ Fired by the collapse/expand toggle button.
 >
 > * `event` The original event object, most likely click.
 > * `ui.label` The label text of the option group being toggled.
-> * `ui.collapsed` A boolean indicating whether the option group is currently collapsed.
+> * `ui.collapsed` A boolean indicating whether the option group is collapsed after the operation completes.
 ***
 `create`
 
