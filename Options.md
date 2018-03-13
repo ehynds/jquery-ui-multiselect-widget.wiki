@@ -106,6 +106,7 @@ A boolean value that causes the widget to omit the button and instead of a pop-u
 An integer value may be specified. If the current count of selections is greater than maxSelected when a new selection is made, then a message is displayed, and the new selection is undone.
 
 **Default:** `null`
+***
 `menuHeight`
 
 A numeric or string value directly or indirectly specifying the height of the checkbox container (scroll area). 
