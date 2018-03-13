@@ -68,7 +68,7 @@ _Example linkInfo option usage with HTML entities used as icons:_
         flipAll: {icon: '<span class="html-entity">&#10226;</span>'},
         collapseAll: {icon: '<span class="html-entity"></span>'},
         expandAll: {icon: '<span class="html-entity"></span>'},
-        collapse: {icon: '<span class="html-entity"></span>'},
+        collapse: {icon: '<span class="html-entity">&#8964;</span>'},
         expand: {icon: '<span class="html-entity"></span>'},
     };
 
