@@ -31,11 +31,9 @@ A numeric or string value directly or indirectly specifying the width of the mai
 
 Additional class(es) to apply to BOTH the button and menu for further customization. Separate multiple classes with a space. You'll need to scope your CSS to differentiate between the button & menu:
 
-**CSS:**  
-
-    /* button */
+    /* button styling with custom class name*/
     .ui-multiselect.myClass {}
-    /* menu */
+    /* menu styling with custom class name */
     .ui-multiselect-menu.myClass {}
 
 **Default:** Empty string
