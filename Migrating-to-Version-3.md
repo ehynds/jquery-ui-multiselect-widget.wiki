@@ -21,7 +21,8 @@ _The purpose of this wiki page is not to comprehensively describe each option in
 - `uncheckAllText` - The linkInfo option is now used for configuring all link text and icons.
 
 **2.  Renamed Options**
-- `minWidth` - Renamed as `buttonWidth`. _(Essentially `minWidth` was setting the button width in the past.)_
+- `minWidth` - Renamed as `buttonWidth`.  
+_(Essentially `minWidth` was setting the button width in the past.)_
 - `height`- Renamed as `menuHeight`.
 - `hide` - Renamed as `closeEffect`.
 - `show` - Renamed as `openEffect`.
