@@ -70,6 +70,15 @@ Valid link identifiers for the header are: `checkAll`, `uncheckAll`, `flipAll`, 
 
 **Default:** `['checkAll','uncheckAll']`
 ***
+`linkInfo`
+
+A plain object that allows link customization information to be specified.  The structure of the object is similar to the linkDefaults object in the widget code.  Generally, it is a nested object:  
+
+    {link_key_1:{icon: 'myicon1', text: 'mytext1', title: 'mytitle1'}, link_key_2: ... etc.}
+
+Refer to the Customization wiki for a detailed description of how to use this option.
+
+***
 `menuHeight`
 
 A numeric or string value directly or indirectly specifying the height of the checkbox container (scroll area). 
