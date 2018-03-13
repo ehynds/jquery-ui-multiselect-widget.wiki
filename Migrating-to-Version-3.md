@@ -22,7 +22,7 @@ _The purpose of this wiki page is not to comprehensively describe each option in
 
 **2.  Renamed Options**
 - `minWidth` - Renamed as `buttonWidth`.  
-_(Essentially `minWidth` was setting the button width in the past.)_
+_(Essentially_ `minWidth` _was setting the button width in the past.)_
 - `height`- Renamed as `menuHeight`.
 - `hide` - Renamed as `closeEffect`.
 - `show` - Renamed as `openEffect`.
