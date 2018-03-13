@@ -1,5 +1,5 @@
 ### Available Options
-
+***
 `appendTo`
 
 Selector for the element under which the multiselect elements should be added. This option follows the jQuery UI [recommended](https://api.jqueryui.com/theming/stacking-elements/) stacking order. If a dialog or `.ui-front` is found in the widget's ancestors, the menu will append to that element. Otherwise it will append to the body. Setting this option will override that behavior.
