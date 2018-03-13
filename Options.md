@@ -81,6 +81,8 @@ A plain object that allows link customization information to be specified.  The 
       etc.
     }
 
+The recognized link keys are the following: open, close, checkAll, uncheckAll, flipAll, collapse, expand, collapseAll, and expandAll.
+
 **Note:** Because the supplied object is merged with the internal linkDefaults object via an $.extend(), you only need to specify the items in the settings option to be changed from the default.
 
 Refer to the [Customization](https://github.com/ehynds/jquery-ui-multiselect-widget/wiki/Customization) wiki for a detailed description of how to use this option.
