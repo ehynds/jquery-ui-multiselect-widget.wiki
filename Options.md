@@ -57,13 +57,25 @@ The name of the effect to use when the menu closes. To control the speed as well
 
 Determines if all option inputs should be disabled when the widget is disabled.
 
-**Default:** true
+**Default:** `true`
+***
+`groupsCollapsable`
+
+A boolean true / false value that determines if clicking on an option group heading collapses the option group and hides all of its options.
+
+**Default:** `false`
 ***
 `groupColumns`
 
 Determines if option groups will be displayed as columns instead of rows.
 
-**Default:** false
+**Default:** `false`
+***
+`groupsSelectable`
+
+A boolean true / false value that determines if clicking on an option group heading selects all of its options.
+
+**Default:** `true`
 ***
 `header` 
 
