@@ -162,5 +162,5 @@ Fires when all the options are all unchecked by either clicking the "uncheck all
 ***
 `resize`
 
-Triggered when the widget is resized, if the resizableHeight option is enabled.
+Triggered when the widget is resized, if the resizableHeight option is enabled.  Returning false from the event handler cancels the resize operation.
 ***
