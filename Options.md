@@ -77,8 +77,11 @@ A plain object that allows link customization information to be specified.  The 
     {
       link_key_1: {icon: 'myicon1', text: 'mytext1', title: 'mytitle1'}, 
       link_key_2: {icon: 'myicon2', text: 'mytext2', title: 'mytitle2'}, 
-      ... etc.
+      ... 
+      etc.
     }
+
+**Note:** Because the supplied object is merged with the internal linkDefaults object via an $.extend(), you only need to specify the items in the settings option to be changed from the default.
 
 Refer to the [Customization](https://github.com/ehynds/jquery-ui-multiselect-widget/wiki/Customization) wiki for a detailed description of how to use this option.
 
