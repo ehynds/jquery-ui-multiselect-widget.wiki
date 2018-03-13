@@ -74,7 +74,11 @@ Valid link identifiers for the header are: `checkAll`, `uncheckAll`, `flipAll`, 
 
 A plain object that allows link customization information to be specified.  The structure of the object is similar to the linkDefaults object in the widget code.  Generally, it is a nested object:  
 
-    {link_key_1:{icon: 'myicon1', text: 'mytext1', title: 'mytitle1'}, link_key_2: ... etc.}
+    {
+      link_key_1: {icon: 'myicon1', text: 'mytext1', title: 'mytitle1'}, 
+      link_key_2: {icon: 'myicon2', text: 'mytext2', title: 'mytitle2'}, 
+      ... etc.
+    }
 
 Refer to the [Customization](https://github.com/ehynds/jquery-ui-multiselect-widget/wiki/Customization) wiki for a detailed description of how to use this option.
 
