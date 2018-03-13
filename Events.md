@@ -49,6 +49,13 @@ Fires right before the menu opens. Prevent the menu from opening by returning fa
 
 Fires right before the check state of options in a specific option group is toggled. 
 
+>     $("#multiselect").on("multiselectbeforeoptgrouptoggle", function(event, ui) {
+>         //Function body
+>     }
+
+> * `event` The original event object, most likely click.
+> * `ui.inputs` An array containing all the option inputs (checkboxes).
+> * `ui.label` The label text of the option group being toggled.
 ***
 `beforeuncheckall`
 
@@ -62,14 +69,14 @@ Fires when all the options are checked by either clicking the "check all" link i
 
 Fires when a checkbox is checked or unchecked.
 
-    $("#multiselect").on("multiselectclick", function(event, ui) {
-        //Function body
-    }
+>     $("#multiselect").on("multiselectclick", function(event, ui) {
+>         //Function body
+>     }
 
-* `event` The original event object, most likely click.
-* `ui.value` The value of the checkbox.
-* `ui.text` The text of the checkbox.
-* `ui.checked` Whether or not the input was checked or unchecked.
+> * `event` The original event object, most likely click.
+> * `ui.value` The value of the checkbox.
+> * `ui.text` The text of the checkbox.
+> * `ui.checked` Whether or not the input was checked or unchecked.
 
 ***
 `close`
