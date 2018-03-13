@@ -10,7 +10,7 @@ Version 3 of the multiselect widget is intended to keep the best parts of the pa
 
 4.  To support the new features and functionality, a number of new widget methods and events have also been added.
 
-The purpose of this wiki page is not to comprehensively describe each option in Version 3.  Instead, we are just pointing out where there are changes.  The other wikis that describe the options will be updated to reflect the new options and usage.
+_The purpose of this wiki page is not to comprehensively describe each option in Version 3.  Instead, we are just pointing out where there are changes.  The other wikis that describe the options will be updated to reflect the new options and usage._
 
 **1.  Eliminated options**
 - `checkAllText` - The linkInfo option is now used for configuring all link text and icons.
