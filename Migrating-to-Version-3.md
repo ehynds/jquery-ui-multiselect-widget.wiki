@@ -30,7 +30,8 @@ The purpose of this wiki page is not to comprehensively describe each option in 
 - `buttonWidth`, `menuWidth`, & `menuHeight` - These can now take a variety of units (e.g. '2in') specified as part of the dimension.  Additionally, the width dimensions can be specified as minimum values w/ the '>=' syntax. Lastly, each can take 'auto' as their value, and 'size' can be specified for the height dimension to make the widget reference the size attribute of the underlying native select.
 - `header` - In addition to `false` or string value, an array of keywords (e.g., `['uncheckAll','checkAll']`) can now be specified for the header option to specify what links to show in the header and in what order.
 - `position` - When using this option, you do not have to specify an entire object, as the position properties you do specify are merged internally with the default position object via an $.extend().
-> **Note:** The default position object is `{'my': 'left top', 'at': 'left bottom', 'of': $button}`.
+> **Note:** The default position object is
+> `{'my': 'left top', 'at': 'left bottom', 'of': $button}`.
 
 **4. New Options**
 - `addInputNames` - This option allows you to control whether the widget creates input names for each checkbox input.
