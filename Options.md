@@ -81,7 +81,7 @@ A plain object that allows link customization information to be specified.  The 
       etc.
     }
 
-The recognized link keys are the following: open, close, checkAll, uncheckAll, flipAll, collapse, expand, collapseAll, and expandAll.
+_The recognized link keys are the following: open, close, checkAll, uncheckAll, flipAll, collapse, expand, collapseAll, and expandAll._
 
 **Note:** Because the supplied object is merged with the internal linkDefaults object via an $.extend(), you only need to specify the items in the settings option to be changed from the default.
 
