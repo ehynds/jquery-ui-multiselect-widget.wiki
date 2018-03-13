@@ -4,7 +4,7 @@
 
 Selector for the element under which the multiselect elements should be added. This option follows the jQuery UI [recommended](https://api.jqueryui.com/theming/stacking-elements/) stacking order. If a dialog or `.ui-front` is found in the widget's ancestors, the menu will append to that element. Otherwise it will append to the body. Setting this option will override that behavior.
 
-Note: If you are seeing a truncated menu, explicitly set this option to `document.body`.
+**Note:** If you are seeing a truncated menu, explicitly set this option to `document.body`.
 
 **Default:** `null`
 ***
@@ -18,7 +18,7 @@ A boolean value denoting whether or not to automatically open the menu when the 
 A numeric or string value directly or indirectly specifying the width of the main widget button. If a numeric value is specified, it is assumed that the units are pixels.  If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally. If a string is specified that starts with '>=' or '>', the value is assumed to be a minimum value. 
 If "auto" is specified, the width will be set to 'auto' and will automatically adjust to fit the button's container.  
 
-Note: This option is ignored if the listbox option is set to `true`.
+**Note:** This option is ignored if the listbox option is set to `true`.
 
 **Default:** `225`
 ***
