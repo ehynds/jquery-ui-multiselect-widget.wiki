@@ -15,13 +15,13 @@ _The purpose of this wiki page is not to comprehensively describe each option in
 **1.  Eliminated options**
 - `checkAllText` - The linkInfo option is now used for configuring all link text and icons.
 - `closeIcon` - The linkInfo option is now used for configuring all link text and icons.
-- `minWidth` - This option has been replaced by the buttonWidth option, since essentially minWidth was setting the button width in the past.
 - `multiple` - The widget now directly references whether the multiple option is set on the underlying native select.
 - `showCheckAll` - Specifying the display and order of header links is now done with the header option.
 - `showUncheckAll` - Specifying the display and order of header links is now done with the header option.
 - `uncheckAllText` - The linkInfo option is now used for configuring all link text and icons.
 
 **2.  Renamed Options**
+- `minWidth` - Renamed as `buttonWidth`. _(Essentially `minWidth` was setting the button width in the past.)_
 - `height`- Renamed as `menuHeight`.
 - `hide` - Renamed as `closeEffect`.
 - `show` - Renamed as `openEffect`.
