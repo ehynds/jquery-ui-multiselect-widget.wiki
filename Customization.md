@@ -65,7 +65,7 @@ _Example linkInfo option usage with HTML entities used as icons:_
         close: {icon: '<span class="html-entity">&times;</span>'},
         checkAll: {icon: '<span class="html-entity">&#9745;</span>'},
         uncheckAll: {icon: '<span class="html-entity">&#9744;</span>'},
-        flipAll: {icon: '<span class="html-entity"></span>'},
+        flipAll: {icon: '<span class="html-entity">&#10226;</span>'},
         collapseAll: {icon: '<span class="html-entity"></span>'},
         expandAll: {icon: '<span class="html-entity"></span>'},
         collapse: {icon: '<span class="html-entity"></span>'},
