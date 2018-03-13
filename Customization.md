@@ -26,31 +26,31 @@ In general terms, both linkDefaults and the linkInfo option are nested objects o
 _Example linkInfo option usage with custom link text and titles:_
 
     var linkText = {
-                checkAll: {text: 'All', title: 'Check All foos'},
-                uncheckAll: {text: 'None', title: 'Un-check All foos'}
-            };
+        checkAll: {text: 'All', title: 'Check All foos'},
+        uncheckAll: {text: 'None', title: 'Un-check All foos'}
+    };
     $( "#foo" ).multiselect({linkInfo: linkText});
 
 _Example linkInfo option usage with alternative collapse/expand icons (used in the buttons):_
 
     var myIcons = {
-                collapse: {icon: '<span class="ui-icon ui-icon-minus"></span>'},
-                expand: {icon: '<span class="ui-icon ui-icon-plus"></span>'}
-            };
+        collapse: {icon: '<span class="ui-icon ui-icon-minus"></span>'},
+        expand: {icon: '<span class="ui-icon ui-icon-plus"></span>'}
+    };
     $( "#foo" ).multiselect({linkInfo: myIcons});
 
 _Example linkInfo option usage with Font Awesome icons:   
 (Assuming you have Font Awesome loaded.)_
 
     var faIcons = {
-          open: {icon: '<i class="fa fa-carent-down" aria-hidden="true"></i>'},
-          checkAll: {icon: '<i class="fa fa-check-square-o" aria-hidden="true"></i>'},
-          uncheckAll: {icon: '<i class="fa fa-square-o" aria-hidden="true"></i>'},
-          flipAll: {icon: '<i class="fa fa-undo" aria-hidden="true"></i>'},
-          collapseAll: {icon: '<i class="fa fa-double-angle-down" aria-hidden="true"></i>'},
-          expandAll: {icon: '<i class="fa fa-double-angle-right" aria-hidden="true"></i>'},
-          collapse: {icon: '<i class="fa fa-chevron-down" aria-hidden="true"></i>'},
-          expand: {icon: '<i class="fa fa-chevron-right" aria-hidden="true"></i>'}
-      };
+        open: {icon: '<i class="fa fa-carent-down" aria-hidden="true"></i>'},
+        checkAll: {icon: '<i class="fa fa-check-square-o" aria-hidden="true"></i>'},
+        uncheckAll: {icon: '<i class="fa fa-square-o" aria-hidden="true"></i>'},
+        flipAll: {icon: '<i class="fa fa-undo" aria-hidden="true"></i>'},
+        collapseAll: {icon: '<i class="fa fa-double-angle-down" aria-hidden="true"></i>'},
+        expandAll: {icon: '<i class="fa fa-double-angle-right" aria-hidden="true"></i>'},
+        collapse: {icon: '<i class="fa fa-chevron-down" aria-hidden="true"></i>'},
+        expand: {icon: '<i class="fa fa-chevron-right" aria-hidden="true"></i>'}
+    };
     $( "#foo" ).multiselect({linkInfo: faIcons});
 
