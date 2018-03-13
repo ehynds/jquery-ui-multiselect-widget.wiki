@@ -111,7 +111,9 @@ The name of the effect to use when the menu opens. To control the speed as well,
 
 This option allows you to position the menu anywhere you'd like relative to the button; centered, above, below (default), etc. Also provides collision detection to flip the menu above the button when near the bottom of the window. If you do not set this option or if the position utility has not been included, the menu will open below the button. *Requires the jQuery UI [position utility](http://jqueryui.com/position/) and jQuery 1.4.3+. Please see [this demo](http://www.erichynds.com/examples/jquery-ui-multiselect-widget/demos/#position) for usage instructions.*  
 
-**Default:** `{}`  (This is merged with `{my: 'left top', at: 'left bottom', of: $button}` internally.)
+**Default:** `{}`  
+
+**Note:** This is merged with `{my: 'left top', at: 'left bottom', of: $button}` internally via $.extend() to produce the "working position object".
 ***
 `resizableMenu`
 
