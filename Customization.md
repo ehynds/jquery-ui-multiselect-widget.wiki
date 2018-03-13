@@ -44,7 +44,10 @@ _Example linkInfo option usage with Font Awesome icons:
 
     var faIcons = {
                 checkAll: {icon: '<i class="fa fa-check-square-o" aria-hidden="true"></i>'},
-                uncheckAll: {icon: '<i class="fa fa-square-o" aria-hidden="true"></i>'}
+                uncheckAll: {icon: '<i class="fa fa-square-o" aria-hidden="true"></i>'},
+                flipAll: {icon: '<i class="fa fa-undo" aria-hidden="true"></i>'},
+                collapse: {icon: '<i class="fa fa-caret-right" aria-hidden="true"></i>'},
+                expand: {icon: '<i class="fa fa-caret-down" aria-hidden="true"></i>'}
             };
     $( "#foo" ).multiselect({linkInfo: faIcons});
 
