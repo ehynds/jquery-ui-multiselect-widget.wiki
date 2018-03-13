@@ -113,7 +113,7 @@ This option allows you to position the menu anywhere you'd like relative to the 
 
 **Default:** `{}`  
 
-**Note:** This is merged with `{my: 'left top', at: 'left bottom', of: $button}` internally via $.extend() to produce the "working position object".
+**Note:** This is merged with `{my: 'left top', at: 'left bottom', of: $button}` internally via $.extend() to produce a "working position object".
 ***
 `resizableMenu`
 
