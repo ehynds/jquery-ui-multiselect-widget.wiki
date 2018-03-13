@@ -31,7 +31,8 @@ _Example linkInfo option usage with custom link text and titles:_
             };
     $( "#foo" ).multiselect({linkInfo: linkText});
 
-_Example linkInfo option usage with alternative collapse/expand icons:_
+_Example linkInfo option usage with alternative collapse/expand icons  
+(Used in the buttons):_
 
     var myIcons = {
                 collapse: {icon: '<span class="ui-icon ui-icon-minus"></span>'},
