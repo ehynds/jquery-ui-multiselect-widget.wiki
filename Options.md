@@ -1,4 +1,5 @@
 ### Available Options
+_(In alphabetical order.)_
 ***
 `appendTo`
 
