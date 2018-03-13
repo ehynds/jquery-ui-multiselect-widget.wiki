@@ -38,13 +38,13 @@ _(Essentially_ `minWidth` _was setting the button width in the past.)_
 - `addInputNames` - This option allows you to control whether the widget creates input names for each checkbox input.  If you are serializing the underlying select element for submittal to the server via AJAX, then it may be unnecessary for the widget to create input names.
 - `groupsCollapsable` - This option allows you to control whether the option groups can collapsed by clicking on the collapse button that is displayed for each option header.
 - `groupsSelectable` - This option allows you to control whether the option groups can selected/de-selected at once by clicking on the option header.
-- `htmlText` - This option allows you to specify in which parts of the widget ('button' &/or 'options') that the text be treated as html.
+- `htmlText` - This option allows you to provide an array of keywords to specify in which parts of the widget ('button' &/or 'options') that the text be treated as html.
 - `linkInfo` - This option allows you to provide a configuration object to specify alternative text, icons, and titles for the links used in the header (and button).  Refer to the linkDefaults object in the code for proper object structure.  
 > **Note:** As an $.extend() is used to merge anything specified via linkInfo with the defaults in the linkDefaults object, you do not need to specify all link details, just the ones you want to change from the defaults.  Additionally, you can override the link details for all instances of the widget--refer to the i18n code details for how to do this.
 - `listbox` - This option allows you to specify that the widget should not create a button and should be inserted in the html immediately after the native select (not a pop-up).
 - `maxSelected` - This option allows you specify that a maximum number of options can be selected. 
 - `resizableMenu` - This option makes the menu height resizable if the resizable widget is loaded.
-- `wrapText` - This option allows you to specify in which parts of the widget ('button', 'header', &/or 'options') that the text should be wrapped.
+- `wrapText` - This option allows you to provide an array of keywords to specify in which parts of the widget ('button', 'header', &/or 'options') that the text should be wrapped.
 - `zIndex` - This option allows you to override the widget's automatic determination of best z-index for the menu, if needed.
 
 **5. New Filter Options**
