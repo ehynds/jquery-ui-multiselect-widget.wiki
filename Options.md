@@ -62,7 +62,7 @@ Determines if option groups will be displayed as columns instead of rows.
 
 One of the following:
 
-- An array of link identifiers to show in the header (e.g., `['checkAll','uncheckAll']`)
+- An array of link identifiers to show in the header in the order that they should be displayed (e.g., `['checkAll','uncheckAll']`)
 - A custom string that is displayed in the header instead of any links.
 - The boolean value `false`.  No header is displayed.
 
