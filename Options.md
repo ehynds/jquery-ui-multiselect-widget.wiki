@@ -95,6 +95,12 @@ Refer to the [Customization](https://github.com/ehynds/jquery-ui-multiselect-wid
 
 **Default:** `null`
 ***
+`listbox`
+
+A boolean value that causes the widget to omits the button and instead of a pop-up inserts the open menu directly after the native select as a list box.
+
+**Default:** `false`
+***
 `maxSelected`
 
 An integer value may be specified. If the current count of selections is greater than maxSelected when a new selection is made, then a message is displayed, and the new selection is undone.
