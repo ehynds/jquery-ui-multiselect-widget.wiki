@@ -59,7 +59,11 @@ Determines if option groups will be displayed as columns instead of rows.
 ***
 `header` 
 
-Either an array of link identifiers to show in the header (e.g., `['checkAll','uncheckAll']`), a custom string, or `false`.  If specify a custom string, it will be shown instead of any links.  If you specify `false`, no header is displayed.
+One of the following:
+
+- An array of link identifiers to show in the header (e.g., `['checkAll','uncheckAll']`)
+- A custom string.  The string is displayed in the header instead of any links.
+- The boolean value `false`.  No header is displayed.
 
 Valid link identifiers for the header are: `checkAll`, `uncheckAll`, `flipAll`, `collapseAll`, or `expandAll`
 
