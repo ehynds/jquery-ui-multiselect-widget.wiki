@@ -190,3 +190,6 @@ List of 'button', 'header', &/or 'options' indicating in which parts of the widg
 `zIndex`
 
 Overrides the z-index set for the menu container.  Typically, the widget will automatically determine the best z-index, but it may be necessarily to override it for edge cases.
+
+**Default:** `null`
+***
