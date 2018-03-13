@@ -10,7 +10,8 @@ Selector for the element under which the multiselect elements should be added. T
 ***
 `autoOpen`
 
-A boolean value denoting whether or not to automatically open the menu when the widget is initialized.  
+A boolean value denoting whether or not to automatically open the menu when the widget is initialized.
+
 **Default:** `false`
 ***
 `buttonWidth`
@@ -31,6 +32,7 @@ Additional class(es) to apply to BOTH the button and menu for further customizat
 `closeEffect`
 
 The name of the effect to use when the menu closes. To control the speed as well, pass in an array: `['explode', 500]`  
+
 **Default:** Empty string
 ***
 `disableInputsOnToggle`
@@ -62,26 +64,31 @@ A numeric or string value directly or indirectly specifying the height of the ch
 `menuWidth`
 
 Sets a width for the menu after the button is clicked. Useful if you have long text options or there was limited space for the select.  
+
 **Default:** Default matches the button width.
 ***
 `noneSelectedText`
 
 The default text the select box when no options have been selected.  
+
 **Default:** `"Select options"`
 ***
 `openEffect`
 
 The name of the effect to use when the menu opens. To control the speed as well, pass in an array: `['slide', 500]`  
+
 **Default:** Empty string
 ***
 `position`
 
 This option allows you to position the menu anywhere you'd like relative to the button; centered, above, below (default), etc. Also provides collision detection to flip the menu above the button when near the bottom of the window. If you do not set this option or if the position utility has not been included, the menu will open below the button. *Requires the jQuery UI [position utility](http://jqueryui.com/position/) and jQuery 1.4.3+. Please see [this demo](http://www.erichynds.com/examples/jquery-ui-multiselect-widget/demos/#position) for usage instructions.*  
+
 **Default:** `{my: 'left top', at: 'left bottom', of: $button}`
 ***
 `selectedList`
 
 A numeric (or boolean to disable) value denoting whether or not to display the checked opens in a list, and how many. A number greater than 0 denotes the maximum number of list items to display before switching over to the selectedText parameter. A value of 0 or false is disabled.  
+
 **Default:** `false`
 ***
 `selectedListSeparator`
@@ -94,5 +101,6 @@ Sets the separator text used to separate selected items shown in the button text
 `selectedText`
 
 The text to display in the select box when options are selected (if selectedList is false). A pound sign (#) will automatically replaced by the number of checkboxes selected. If two pound signs are present in this parameter, the second will be replaced by the total number of checkboxes available. Example: "# of # checked". This parameter also accepts an anonymous function with three arguments: the number of checkboxes checked, the total number of checkboxes, and an array of the checked checkbox DOM elements. See examples for usage.  
+
 **Default:** `"# selected"`
 ***
