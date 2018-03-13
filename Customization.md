@@ -45,7 +45,8 @@ _Example linkInfo option usage with Font Awesome icons:
 (Assuming you have Font Awesome loaded.)_
 
     var faIcons = {
-        open: {icon: '<i class="fa fa-carent-down" aria-hidden="true"></i>'},
+        open: {icon: '<i class="fa fa-caret-down" aria-hidden="true"></i>'},
+        close: {icon: '<i class="fa fa-close" aria-hidden="true"></i>'},
         checkAll: {icon: '<i class="fa fa-check-square-o" aria-hidden="true"></i>'},
         uncheckAll: {icon: '<i class="fa fa-square-o" aria-hidden="true"></i>'},
         flipAll: {icon: '<i class="fa fa-undo" aria-hidden="true"></i>'},
