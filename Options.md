@@ -72,7 +72,9 @@ Valid link identifiers for the header are: `checkAll`, `uncheckAll`, `flipAll`, 
 ***
 `htmlText`
 
+This option allows you to provide an array of keywords to specify in which parts of the widget ('button' &/or 'options') that the text be treated as html.
 
+**Default:** `[]`
 ***
 `linkInfo`
 
