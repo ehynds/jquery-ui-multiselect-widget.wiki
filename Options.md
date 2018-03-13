@@ -18,9 +18,10 @@ A boolean value denoting whether or not to automatically open the menu when the 
 
 A numeric or string value directly or indirectly specifying the width of the main widget button. 
 
+- If null is specified, the button width will match the width of the native select element.
 - If a numeric value is specified, it is assumed that the units are pixels.  
 - If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally. 
-- If a string is specified that starts with '>=' or '>', the value is assumed to be a minimum value. 
+- If a string is specified that starts with '>=' or '>', the value is assumed to be a minimum value that is compared against the width of the native select element.
 - If "auto" is specified, the width will be set to 'auto' and will automatically adjust to fit the button's container.  
 
 **Note:** This option is ignored if the listbox option is set to `true`.
@@ -71,15 +72,28 @@ Valid link identifiers for the header are: `checkAll`, `uncheckAll`, `flipAll`, 
 ***
 `menuHeight`
 
-A numeric or string value directly or indirectly specifying the height of the checkbox container (scroll area). If a numeric value is specified, it is assumed that the units are pixels.  If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally.  If "auto" is specified, the height will be calculated based on the number of check boxes in the menu.  If the option is set to "size", the size attribute of the native select element will be used for the number of rows to show.
+A numeric or string value directly or indirectly specifying the height of the checkbox container (scroll area). 
+
+- If a numeric value is specified, it is assumed that the units are pixels.  
+-  If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally.  
+-  If "auto" or null is specified, the height will be calculated based on the number of check boxes in the menu.  
+-  If the option is set to "size", the size attribute of the native select element will be used for the number of rows to show.
+
+**Note:** The menu height is limited to the visible area in the container window.
 
 **Default:** `175`
 ***
 `menuWidth`
 
-Sets a width for the menu after the button is clicked. Useful if you have long text options or there was limited space for the select.  
+A numeric or string value directly or indirectly specifying the width of the menu displayed after the button is clicked. Useful if you have long text options or there was limited space for the select.  
 
-**Default:** Default matches the button width.
+- If null is specified, the menu width will match the button width.
+- If a numeric value is specified, it is assumed that the units are pixels.  
+- If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally. 
+- If a string is specified that starts with '>=' or '>', the value is assumed to be a minimum value that is compared against the button width.
+- If "auto" is specified, a "best fit width" will be determined for the menu.
+
+**Default:** null (Default matches the button width.)
 ***
 `noneSelectedText`
 
