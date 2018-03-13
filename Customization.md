@@ -29,6 +29,7 @@ _Example linkInfo option usage with custom link text and titles:_
         checkAll: {text: 'All', title: 'Check All foos'},
         uncheckAll: {text: 'None', title: 'Un-check All foos'}
     };
+
     $( "#foo" ).multiselect({linkInfo: linkText});
 
 _Example linkInfo option usage with alternative collapse/expand icons (used in the buttons):_
@@ -37,6 +38,7 @@ _Example linkInfo option usage with alternative collapse/expand icons (used in t
         collapse: {icon: '<span class="ui-icon ui-icon-minus"></span>'},
         expand: {icon: '<span class="ui-icon ui-icon-plus"></span>'}
     };
+
     $( "#foo" ).multiselect({linkInfo: myIcons});
 
 _Example linkInfo option usage with Font Awesome icons:   
@@ -52,5 +54,6 @@ _Example linkInfo option usage with Font Awesome icons:
         collapse: {icon: '<i class="fa fa-chevron-down" aria-hidden="true"></i>'},
         expand: {icon: '<i class="fa fa-chevron-right" aria-hidden="true"></i>'}
     };
+
     $( "#foo" ).multiselect({linkInfo: faIcons});
 
