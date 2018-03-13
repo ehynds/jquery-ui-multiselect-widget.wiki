@@ -30,8 +30,8 @@ A numeric or string value directly or indirectly specifying the width of the mai
 `classes`
 
 Additional class(es) to apply to BOTH the button and menu for further customization. Separate multiple classes with a space. You'll need to scope your CSS to differentiate between the button & menu:
-  
-**CSS:**
+
+**CSS:**  
     /* button */
     .ui-multiselect.myClass {}
     /* menu */
