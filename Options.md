@@ -76,7 +76,7 @@ A plain object that allows link customization information to be specified.  The 
 
     {link_key_1:{icon: 'myicon1', text: 'mytext1', title: 'mytitle1'}, link_key_2: ... etc.}
 
-Refer to the Customization wiki for a detailed description of how to use this option.
+Refer to the [Customization](https://github.com/ehynds/jquery-ui-multiselect-widget/wiki/Customization) wiki for a detailed description of how to use this option.
 
 ***
 `menuHeight`
