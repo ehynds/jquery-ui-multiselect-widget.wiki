@@ -97,6 +97,14 @@ Fired by the collapseAll() method after the collapse operation is completed.
 `collapsetoggle`
 
 Fired by the collapse/expand toggle button.
+
+>     $("#multiselect").on("multiselectcollapsetoggle", function(event, ui) {
+>         //Function body
+>     }
+>
+> * `event` The original event object, most likely click.
+> * `ui.label` The label text of the option group being toggled.
+> * `ui.collapsed` A boolean indicating whether the option group is currently collapsed.
 ***
 `create`
 
