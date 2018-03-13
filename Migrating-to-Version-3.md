@@ -58,7 +58,7 @@ _(Essentially_ `minWidth` _was setting the button width in the past.)_
 - `flipAll` - Invert (flip) all options checked state or just the option group specified by optional parameter `groupID`.
 - `getCollapsed` - Returns an array of the currently collapsed option groups.
 - `getNamespaceID` - Returns the namespace ID of the current widget instance.
-- `resync` - Re-synchronizes the menu options checked state with the selected state of the native select's options.
+- `resync` - Re-synchronizes the menu options checked state with the selected state of the native select's options without having to rebuild the menu via refresh.
 - `value` - Sets or returns the value of the underlying select element. If setting, the widget's menu options are re-synchonized with the underlying select.
 
 
