@@ -97,7 +97,7 @@ Refer to the [Customization](https://github.com/ehynds/jquery-ui-multiselect-wid
 ***
 `listbox`
 
-A boolean value that causes the widget to omits the button and instead of a pop-up inserts the open menu directly after the native select as a list box.
+A boolean value that causes the widget to omit the button and instead of a pop-up inserts the open menu directly after the native select as a list box.
 
 **Default:** `false`
 ***
