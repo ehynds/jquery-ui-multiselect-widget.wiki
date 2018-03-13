@@ -31,6 +31,13 @@ Fires right before all option groups are collapsed.
 
 Fires right before the collapsed state of a specific option group is toggled.
 
+>     $("#multiselect").on("multiselectbeforecollapsetoggle", function(event, ui) {
+>         //Function body
+>     }
+>
+> * `event` The original event object, most likely click.
+> * `ui.label` The label text of the option group being toggled.
+> * `ui.collapsed` A boolean indicating whether the option group is currently collapsed.
 ***
 `beforeexpandall`
 
