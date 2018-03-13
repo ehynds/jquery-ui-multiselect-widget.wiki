@@ -18,18 +18,24 @@ A boolean value denoting whether or not to automatically open the menu when the 
 
 A numeric or string value directly or indirectly specifying the width of the main widget button. 
 
-> - If a numeric value is specified, it is assumed that the units are pixels.  
-> - If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally. 
-> - If a string is specified that starts with '>=' or '>', the value is assumed to be a minimum value. 
-> - If "auto" is specified, the width will be set to 'auto' and will automatically adjust to fit the button's container.  
->
-> **Note:** This option is ignored if the listbox option is set to `true`.
+- If a numeric value is specified, it is assumed that the units are pixels.  
+- If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally. 
+- If a string is specified that starts with '>=' or '>', the value is assumed to be a minimum value. 
+- If "auto" is specified, the width will be set to 'auto' and will automatically adjust to fit the button's container.  
+
+**Note:** This option is ignored if the listbox option is set to `true`.
 
 **Default:** `225`
 ***
 `classes`
 
-Additional class(es) to apply to BOTH the button and menu for further customization. Separate multiple classes with a space. You'll need to scope your CSS to differentiate between the button/menu: css /* button */ .ui-multiselect.myClass {} /* menu */ .ui-multiselect-menu.myClass {}  
+Additional class(es) to apply to BOTH the button and menu for further customization. Separate multiple classes with a space. You'll need to scope your CSS to differentiate between the button & menu: 
+
+    CSS:
+    /* button */
+    .ui-multiselect.myClass {}
+    /* menu */
+    .ui-multiselect-menu.myClass {}
 
 **Default:** Empty string
 ***
