@@ -21,7 +21,7 @@ A numeric or string value directly or indirectly specifying the width of the mai
 - If null is specified, the button width will match the width of the native select element.
 - If a numeric value is specified, it is assumed that the units are pixels.  
 - If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally. 
-- If a string is specified that starts with '>=' or '>', the value is assumed to be a minimum value that is compared against the width of the native select element.
+- If a string is specified that starts with '>=' / '>' or '<=' / '<', the value is assumed to be a minimum or maximum value, respectively, that is compared against the width of the native select element.
 - If "auto" is specified, the width will be set to 'auto' and will automatically adjust to fit the button's container.  
 
 **Note:** This option is ignored if the listbox option is set to `true`.
@@ -90,7 +90,7 @@ A numeric or string value directly or indirectly specifying the width of the men
 - If null is specified, the menu width will match the button width.
 - If a numeric value is specified, it is assumed that the units are pixels.  
 - If a string value containing a number is specified, the value is checked for one of several accepted units (px, pt, em, in, cm, mm, or %) following the number, and the value is converted to pixels internally. 
-- If a string is specified that starts with '>=' or '>', the value is assumed to be a minimum value that is compared against the button width.
+- If a string is specified that starts with '>=' / '>' or '<=' / '<', the value is assumed to be a minimum or maximum value, respectively, that is compared against the button width.
 - If "auto" is specified, a "best fit width" will be determined for the menu.
 
 **Default:** null (Default matches the button width.)
