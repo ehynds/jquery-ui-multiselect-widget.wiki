@@ -120,7 +120,15 @@ Triggered when the flipAll() method after the flipAll operation is completed.
 ***
 `maxselected`
 
-Triggered when the user has reached the maximum number of selections as specified by the maxSelected option.
+Triggered when the user has reached the maximum number of selections as specified by the maxSelected option.  If a false value is returned no message is displayed for the user, but the new selection is still reverted.
+
+>     $("#multiselect").on("multiselectcollapsetoggle", function(event, ui) {
+>         //Function body
+>     }
+>
+> * `event` The original event object, most likely click.
+> * `ui.labels` An array of all option labels.
+> * `ui.inputs` An array of all option inputs, before any new selection is reverted.
 ***
 `open`
 
