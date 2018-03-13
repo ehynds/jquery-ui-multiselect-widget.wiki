@@ -174,6 +174,12 @@ This parameter also accepts an anonymous function with three arguments: the numb
 
 **Default:** `"# selected"`
 ***
+`wrapText`
+
+List of 'button', 'header', &/or 'options' indicating in which parts of the widget to wrap text.
+
+**Default:** `['button','header','options']`
+***
 `zIndex`
 
 Overrides the z-index set for the menu container.  Typically, the widget will automatically determine the best z-index, but it may be necessarily to override it for edge cases.
