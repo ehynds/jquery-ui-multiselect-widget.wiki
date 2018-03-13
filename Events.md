@@ -77,18 +77,28 @@ Fires when a checkbox is checked or unchecked.
 Fires after the widget closes.
 ***
 `collapseall`
+
+Fired by the collapseAll() method after the collapse operation is completed.
 ***
 `collapsetoggle`
+
+Fired by the collapse/expand toggle button.
 ***
 `create`
 
 *Requires jQuery UI Widget Factory 1.8.6+* Fires when the widget is created for the first time.
 ***
 `expandall`
+
+Fired by the expandAll() method after the expand operation is completed.
 ***
 `flipall`
+
+Triggered when the flipAll() method after the flipAll operation is completed.
 ***
 `maxselected`
+
+Triggered when the user has reached the maximum number of selections as specified by the maxSelected option.
 ***
 `open`
 
@@ -109,12 +119,18 @@ Fires when an optgroup label is clicked on. This event receives the original eve
 
 ***
 `refresh`
+
+Triggered when the refresh() method is executed.
 ***
 `resync`
+
+Triggered when the resync() method is executed.
 ***
 `uncheckall`
 
 Fires when all the options are all unchecked by either clicking the "uncheck all" link in the header, or when the "uncheckall" method is programatically called (see next section).
 ***
 `resize`
+
+Triggered when the widget is resized, if the resizableHeight option is enabled.
 ***
