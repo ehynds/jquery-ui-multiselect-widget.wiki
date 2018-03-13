@@ -122,14 +122,14 @@ Fires after the widget opens.
 
 Fires when an optgroup label is clicked on. This event receives the original event object as the first argument, and a hash of values as the second argument.
 
-    $("#multiselect").bind("multiselectoptgrouptoggle", function(event, ui){
-        //Function body
-    });
-
-* `event` The original event object, most likely click.
-* `ui.inputs` An array of checkboxes (DOM elements) inside the optgroup.
-* `ui.label` The text of the optgroup.
-* `ui.checked` Whether or not the checkboxes were checked or unchecked in the toggle (bool value)
+>     $("#multiselect").bind("multiselectoptgrouptoggle", function(event, ui){
+>         //Function body
+>     });
+>
+> * `event` The original event object, most likely click.
+> * `ui.inputs` An array of checkboxes (DOM elements) inside the optgroup.
+> * `ui.label` The text of the optgroup.
+> * `ui.checked` Whether or not the checkboxes were checked or unchecked in the toggle (bool value)
 
 ***
 `refresh`
