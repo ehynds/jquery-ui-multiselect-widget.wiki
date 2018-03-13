@@ -86,8 +86,12 @@ _The recognized link keys are the following: open, close, checkAll, uncheckAll, 
 **Note:** Because the supplied object is merged with the internal linkDefaults object via an $.extend(), you only need to specify the items in the settings option to be changed from the default.
 
 Refer to the [Customization](https://github.com/ehynds/jquery-ui-multiselect-widget/wiki/Customization) wiki for a detailed description of how to use this option.
-
+**Default:** `null`
 ***
+`maxSelected`
+
+An integer value may be specified. If the current count of selections is greater than maxSelected when a new selection is made, then a message is displayed, and the new selection is undone.
+**Default:** `null`
 `menuHeight`
 
 A numeric or string value directly or indirectly specifying the height of the checkbox container (scroll area). 
