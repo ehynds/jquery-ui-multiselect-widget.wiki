@@ -34,3 +34,10 @@ The following function can be defined to convert Version 2 settings options for 
                                      );
        }
     };
+
+This function can just be called from _create() in the code as follows:
+
+      // Convert version style 2 options.
+      if (this._migrateOptions && typeof this._migrateOptions === 'function') {
+         this._migrateOptions();
+      }
