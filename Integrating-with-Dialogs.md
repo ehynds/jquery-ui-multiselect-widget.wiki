@@ -4,7 +4,7 @@ Implementing the Multiselect widget in dialogs is a common usage scenario.  Ther
 
 * **How To Fix:**  If you are seeing menu truncation, then you should first try explicitly setting the appendTo option to `document.body`.  Alternatively, if you have a sufficiently tall dialog, you can try setting the `within` property for the position object to the jQuery object you set the dialog on so that the widget's menu is forced to be constrained in the interior scrolling portion of the dialog.  _(This latter approach presumes you are using the jQuery UI position feature.)_
 
-* When appending to the body, you need to be aware that you may need to adjust the z-index of the menu so that it the menu is not obscured by the dialog itself.  The widget attempts to make a determination for the best z-index, but in case it makes a bad guess, you can override it via the new zIndex option.
+* When appending to the body, you need to be aware that you may need to adjust the z-index of the menu so that it the menu is not obscured by the dialog itself.  The widget attempts to make a determination for the best z-index, but in case it makes a bad guess, you can override it via the zIndex option.
 
 2.  If you are integrating the dialog into a jQuery UI **modal** dialog, you should be aware that, by design, modal dialogs attempt to block interaction or access to any HTML elements that are not descendants of the modal dialog itself.  The multiselect widget now makes use of the jQuery UI _allowInteraction extension point for jQuery UI dialogs to ensure that the widget is "whitelisted" and can be interacted with.
 
