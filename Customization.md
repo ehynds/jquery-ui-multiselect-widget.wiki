@@ -23,7 +23,7 @@ In general terms, both linkDefaults and the linkInfo option are nested objects o
 
 > **Note:** The linkDefaults object also specifies a class name for each of the above top level keys/links.  The class names are used internally in the widget and _should not be overridden_.
 
-_Example linkInfo option usage with custom link text and titles:_
+Example linkInfo option usage with custom link text and titles:
 
     var linkText = {
         checkAll: {text: 'All', title: 'Check All foos'},
@@ -32,7 +32,7 @@ _Example linkInfo option usage with custom link text and titles:_
 
     $( "#foo" ).multiselect({linkInfo: linkText});
 
-_Example linkInfo option usage with alternative collapse/expand icons (used in the buttons):_
+Example linkInfo option usage with alternative collapse/expand icons (used in the buttons):
 
     var myIcons = {
         collapse: {icon: '<span class="ui-icon ui-icon-minus"></span>'},
@@ -41,8 +41,8 @@ _Example linkInfo option usage with alternative collapse/expand icons (used in t
 
     $( "#foo" ).multiselect({linkInfo: myIcons});
 
-_Example linkInfo option usage with Font Awesome icons:   
-(Assuming you have Font Awesome loaded.)_
+Example linkInfo option usage with Font Awesome icons:   
+(Assuming you have Font Awesome loaded.)
 
     var faIcons = {
         open: {icon: '<i class="fa fa-caret-down" aria-hidden="true"></i>'},
@@ -58,7 +58,7 @@ _Example linkInfo option usage with Font Awesome icons:
 
     $( "#foo" ).multiselect({linkInfo: faIcons});
 
-_Example linkInfo option usage with HTML entities used as icons:_
+Example linkInfo option usage with HTML entities used as icons:
 
     var htmlIcons = {
         open: {icon: '<span class="html-entity">&#9660;</span>'},
