@@ -6,7 +6,7 @@ Implementing the Multiselect widget in dialogs is a common usage scenario.  Ther
 
 * When appending to the body, you need to be aware that you may need to adjust the z-index of the menu so that it the menu is not obscured by the dialog itself.  The widget attempts to make a determination for the best z-index, but in case it makes a bad guess, you can override it via the zIndex option.
 
-* When using the listbox option, you should be aware that the listbox dimensions may not be set correctly if you instantiate the widget in the dialog's create event handler.  This is because the dialog's div container is hidden in the create event, and the widget needs visible elements to correctly determine its width and height.  You can address this by setting the width and height in the dialog's open event handler when the dialog is visible.  For example, 
+* When using the listbox option, you should be aware that the listbox dimensions may not be set correctly if you instantiate the widget in the dialog's create event handler as is typical.  This is because the dialog's div container is hidden in the create event, and the widget needs visible elements to correctly determine its width and height.  You can address this by setting the width and height in the dialog's open event handler when the dialog is visible.  For example, 
 
 ```
 open: function() {
