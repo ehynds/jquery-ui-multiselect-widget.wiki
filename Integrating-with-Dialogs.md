@@ -11,7 +11,7 @@ Implementing the Multiselect widget in dialogs is a common usage scenario.  Ther
 3. Other dialogs.  You may run into z-index and interaction issues with modal dialogs, particularly if you must append append to the `document.body` to prevent menu truncation.  The zIndex option is available, which should help but different modal tools may present unique challenges for integration.
 
 4. When using the widget's listbox option, you should be aware that the widget's dimensions may not be set correctly if you instantiate the widget in the dialog's create event handler as is typical.  This is because the dialog's div container is hidden in the create event, and the widget needs visible elements to correctly determine its width and height.<br>
-* **How to Fix:** You can address this by setting the width and height in the dialog's open event handler when the dialog is visible.  For example, 
+* **How To Fix:** You can address this by setting the width and height in the dialog's open event handler when the dialog is visible.  For example, 
 
 ```
 open: function() {
