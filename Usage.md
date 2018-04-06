@@ -21,8 +21,6 @@ Construct a standard select element. Adding `multiple` will create a multiple se
     <option value="5">Option 5</option>
     </select>
 
-**Note:** It is important to terminate each option with an explicit `</option>` tag to prevent trailing white space that can affect widget features like selection lists.
-
 Once the document is ready, initialize the widget on the select box:  
 
     $(document).ready(function(){
