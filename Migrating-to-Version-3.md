@@ -35,7 +35,7 @@ _(Essentially_ `minWidth` _was setting the button width in the past.)_
 > `{'my': 'left top', 'at': 'left bottom', 'of': $button}`.
 
 **4. New Options**
-- `addInputNames` - This option allows you to control whether the widget creates input names for each checkbox input.  If you are serializing the underlying select element for submittal to the server via AJAX, then it may be unnecessary for the widget to create input names.
+- `addInputNames` - This option allows you to control whether the widget creates input names for each checkbox input.  If you are serializing the underlying select element for submittal to the server via AJAX, then it may be unnecessary for the widget to also create input names.
 - `groupsCollapsable` - This option allows you to control whether the option groups can collapsed by clicking on the collapse button that is displayed for each option header.
 - `groupsSelectable` - This option allows you to control whether the option groups can selected/de-selected at once by clicking on the option header.
 - `htmlText` - This option allows you to provide an array of keywords to specify in which parts of the widget ('button' &/or 'options') that the text be treated as html.
