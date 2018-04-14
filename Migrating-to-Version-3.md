@@ -13,12 +13,12 @@ Version 3 of the multiselect widget is intended to keep the best parts of the pa
 _The purpose of this wiki page is **not** to comprehensively describe each option in Version 3.  Instead, we are just pointing out where there are changes.  The other wikis that describe the options will be updated to reflect the new options and usage._
 
 **1.  Eliminated Options**
-- `checkAllText` - The linkInfo option is now used for configuring all link text and icons.
-- `closeIcon` - The linkInfo option is now used for configuring all link text and icons.
-- `multiple` - The widget now directly references whether the multiple option is set on the underlying native select.
-- `showCheckAll` - Specifying the display and order of header links is now done with the header option.
-- `showUncheckAll` - Specifying the display and order of header links is now done with the header option.
-- `uncheckAllText` - The linkInfo option is now used for configuring all link text and icons.
+- `checkAllText` - The `linkInfo` option is now used for configuring all link text and icons.
+- `closeIcon` - The `linkInfo` option is now used for configuring all link text and icons.
+- `multiple` - The widget now directly references whether the `multiple` option is set on the underlying native select.
+- `showCheckAll` - Specifying the display and order of header links is now done with the `header` option.
+- `showUncheckAll` - Specifying the display and order of header links is now done with the `header` option.
+- `uncheckAllText` - The `linkInfo` option is now used for configuring all link text and icons.
 
 **2.  Renamed Options**
 - `height`- Renamed as `menuHeight`.
@@ -30,6 +30,7 @@ _(Essentially_ `minWidth` _was setting the button width in the past.)_
 **3.  New Option Usage**
 - `buttonWidth`, `menuWidth`, & `menuHeight` - These can now take a variety of units (e.g. '2in', '14pt', etc.) specified as part of the dimension.  Additionally, the width dimensions can be specified as minimum values w/ the '>=' syntax. Lastly, each can take 'auto' as their value, and 'size' can be specified for the height dimension to make the widget reference the size attribute of the underlying native select.
 - `header` - In addition to `false` or string value, an array of link identifiers (e.g., `['uncheckAll','checkAll']`) can now be specified for the header option to specify what links to show in the header and in what order.
+> The valid possible link identifiers are:  `checkAll`, `uncheckAll`, `flipAll`, `collapseAll`, & `expandAll`
 - `position` - When using this option, you do not have to specify an entire object, as the position properties you do specify are merged internally with the default position object via an $.extend().
 > **Note:** The default position object is  
 > `{'my': 'left top', 'at': 'left bottom', 'of': $button}`.
